@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS and online store."
+description: "Tour demo businesses using every PresenceWave tool: a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS and online store."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/event-planners/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/event-planners.webp" alt="Hollis &amp; Rowe Events website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Event planners and wedding vendors</span>
+<strong>Hollis &amp; Rowe Events</strong>
+<span class="sh-text">Wedding inquiries, an open dates banner, a new venue waitlist, an after-wedding survey and QR codes on bridal show cards.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/real-estate/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/real-estate.webp" alt="Marlow Home Group website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
