@@ -177,6 +177,31 @@ industries:
         name: "Four Seasons"
         summary: "Practical landing page built around yearly lawn care plans."
         pages: single
+  - id: photographers
+    label: "Photographers"
+    showcase: /showcase/photographers/
+    demo: "Fernwood Photo Co."
+    themes:
+      - id: golden-hour
+        name: "Golden Hour"
+        summary: "Warm landing page for family and newborn photographers with a mini-session booker and a booking form."
+        pages: single
+      - id: darkroom
+        name: "Darkroom"
+        summary: "Dark, gallery-first landing page for wedding and editorial photographers with a portfolio filter and a lightbox."
+        pages: single
+      - id: studio-north
+        name: "Studio North"
+        summary: "Clean multi-page theme for headshot studios with packages, team days and a headshot quote."
+        pages: multi
+      - id: vow-and-veil
+        name: "Vow & Veil"
+        summary: "Editorial multi-page theme for wedding photographers with a coverage builder and wedding stories."
+        pages: multi
+      - id: wild-trail
+        name: "Wild Trail"
+        summary: "Bold landing page for adventure and elopement photographers with a golden hour planner."
+        pages: single
   - id: real-estate
     label: "Real estate agents"
     showcase: /showcase/real-estate/
