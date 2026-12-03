@@ -177,6 +177,31 @@ industries:
         name: "Four Seasons"
         summary: "Practical landing page built around yearly lawn care plans."
         pages: single
+  - id: pet-services
+    label: "Pet services"
+    showcase: /showcase/pet-services/
+    demo: "Bramble & Bone Pet Care"
+    themes:
+      - id: good-day
+        name: "Good Day"
+        summary: "Warm landing page for all-in-one pet care with a visit planner that shows a starting price and what to bring."
+        pages: single
+      - id: suds-and-scissors
+        name: "Suds & Scissors"
+        summary: "Bright, playful landing page for grooming salons with a groom estimator by size, coat and spa extras."
+        pages: single
+      - id: pack-house
+        name: "Pack House"
+        summary: "Bold multi-page theme for dog daycares and boarding with packages and a boarding stay calculator."
+        pages: multi
+      - id: leash-and-stroll
+        name: "Leash & Stroll"
+        summary: "Calm, minimal landing page for dog walkers and pet sitters with a ZIP code check and a weekly walk plan."
+        pages: single
+      - id: whisker-lodge
+        name: "Whisker Lodge"
+        summary: "Calm multi-page theme for cat hotels and cat sitters with a suite picker."
+        pages: multi
   - id: photographers
     label: "Photographers"
     showcase: /showcase/photographers/

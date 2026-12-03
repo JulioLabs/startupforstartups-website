@@ -1,11 +1,11 @@
 ---
-title: "55 Free Website Themes for Local Businesses | PresenceWave"
-description: "55 free, responsive website themes for photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Live previews, plain HTML, free to use."
+title: "60 Free Website Themes for Local Businesses | PresenceWave"
+description: "60 free, responsive website themes for pet care businesses, photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Live previews, plain HTML, free to use."
 date: 2026-11-25
 draft: false
 layout: "landing"
 canonical: "https://presencewave.com/themes/"
-keywords: ["free website themes", "free website templates for small business", "free salon website template", "free dental website template", "free medical clinic website template", "free real estate agent website template", "free realtor website template", "free event planner website template", "free wedding planner website template", "free photographer website template", "free photography website template", "free restaurant website template", "free gym website template", "free cleaning business website template", "free lawn care website template", "free plumber website template", "free tour company website template", "html website templates"]
+keywords: ["free website themes", "free website templates for small business", "free pet grooming website template", "free dog daycare website template", "free salon website template", "free dental website template", "free medical clinic website template", "free real estate agent website template", "free realtor website template", "free event planner website template", "free wedding planner website template", "free photographer website template", "free photography website template", "free restaurant website template", "free gym website template", "free cleaning business website template", "free lawn care website template", "free plumber website template", "free tour company website template", "html website templates"]
 image: "/assets/images/og/themes.jpg"
 ---
 
@@ -13,8 +13,8 @@ image: "/assets/images/og/themes.jpg"
 <section class="sc-hero th-hero">
 <div class="container">
 <div class="rp-eyebrow">Free website themes</div>
-<h1 class="rp-h1">55 free website themes for local businesses.</h1>
-<p class="rp-lead">Photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Most come with something that turns a visitor into a customer, from a quote builder to a booking request. Try any of them live, then download it free.</p>
+<h1 class="rp-h1">60 free website themes for local businesses.</h1>
+<p class="rp-lead">Pet care businesses, photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Most come with something that turns a visitor into a customer, from a quote builder to a booking request. Try any of them live, then download it free.</p>
 <div class="rp-hero-actions">
 <a href="#gallery" class="rp-btn rp-btn-primary">Browse the themes</a>
 <a href="/showcase/" class="rp-btn rp-btn-secondary">See them in action</a>
