@@ -1,0 +1,80 @@
+# Contact form guide slider (/how-to-add-contact-form-to-website/): the contact form on the contact pages of five demo
+# businesses, each in its own brand. Fields as in home_hero.yaml.
+# Images are in static/assets/images/contact-form/: <id>-site-960/1440.webp and <id>-phone.webp, made by
+# scripts/e2e/contact_page_shots.py in the app repo (it also builds the contact pages and prints the pin positions).
+slides:
+  - id: pet-services
+    snippet: true
+    tab: Pet care
+    icon: fa-paw
+    title: A contact form in the business's own colors and fonts
+    business: Bramble & Bone Pet Care
+    kind: Grooming, daycare and boarding
+    theme: Good Day
+    site_label: brambleandbone — contact
+    site_alt: Bramble & Bone Pet Care's contact page with a PresenceWave contact form next to their phone number and address
+    phone: The same form on a phone
+    phone_alt: Bramble & Bone's contact form on a phone
+    showcase: /showcase/pet-services/
+    pins:
+      - { label: Contact form, x: 58, y: 63, side: r }
+  - id: salons-spas
+    snippet: true
+    tab: Salon
+    icon: fa-scissors
+    title: Questions about prices or stylists, answered by email
+    business: Hazel & Hue Salon
+    kind: Salon, barber and spa
+    theme: Golden Hour
+    site_label: hazelandhue — contact
+    site_alt: Hazel & Hue Salon's contact page with a PresenceWave contact form on a blush background
+    phone: The same form on a phone
+    phone_alt: Hazel & Hue's contact form on a phone
+    showcase: /showcase/salons-spas/
+    pins:
+      - { label: Contact form, x: 59, y: 60, side: r }
+  - id: dental-clinics
+    snippet: true
+    tab: Dental clinic
+    icon: fa-tooth
+    title: New patients ask about insurance before they book
+    business: Brightwater Family Dental
+    kind: Family dentistry
+    theme: Fresh Mint
+    site_label: brightwaterdental — contact
+    site_alt: Brightwater Family Dental's contact page with a PresenceWave contact form on a dark teal section
+    phone: The same form on a phone
+    phone_alt: Brightwater's contact form on a phone
+    showcase: /showcase/dental-clinics/
+    pins:
+      - { label: Contact form, x: 56, y: 62, side: r }
+  - id: restaurants-cafes
+    snippet: true
+    tab: Café
+    icon: fa-mug-hot
+    title: Allergen questions and feedback, straight to the team
+    business: Marigold Corner Café
+    kind: Breakfast, lunch and coffee
+    theme: Daybreak
+    site_label: marigoldcorner — contact
+    site_alt: Marigold Corner Café's contact page with a PresenceWave contact form on a bright orange section
+    phone: The same form on a phone
+    phone_alt: Marigold Corner's contact form on a phone
+    showcase: /showcase/restaurants-cafes/
+    pins:
+      - { label: Contact form, x: 59, y: 58, side: r }
+  - id: photographers
+    snippet: true
+    tab: Photographer
+    icon: fa-camera
+    title: Session questions, from first message to booking
+    business: Fernwood Photo Co.
+    kind: Family and newborn photography
+    theme: Golden Hour
+    site_label: fernwoodphoto — contact
+    site_alt: Fernwood Photo Co.'s contact page with a PresenceWave contact form next to the studio's details
+    phone: The same form on a phone
+    phone_alt: Fernwood's contact form on a phone
+    showcase: /showcase/photographers/
+    pins:
+      - { label: Contact form, x: 58, y: 63, side: r }

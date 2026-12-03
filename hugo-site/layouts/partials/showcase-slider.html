@@ -1,0 +1,39 @@
+{{- /* Slider of demo-business screenshots, one slide per tab (the homepage hero, and guide pages through the
+       showcase-slider shortcode). Takes a dict: slides (a list like data/home_hero.yaml), dir (the folder under
+       static/assets/images/ with <id>-site-960/1440.webp and <id>-phone.webp), intro (the line above the tabs) and
+       label (the tab list's accessible name). Only one slider per page: home-hero.js drives the first [data-hh]. */ -}}
+{{- $dir := .dir -}}
+<div class="hh" data-hh>
+<p class="hh-intro">{{ .intro }}</p>
+<div class="hh-top">
+<div class="hh-tabs" role="tablist" aria-label="{{ .label }}">
+{{ range $i, $s := .slides }}<button type="button" class="hh-tab" role="tab" id="hh-tab-{{ $s.id }}" aria-controls="hh-panel-{{ $s.id }}" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}" tabindex="{{ if eq $i 0 }}0{{ else }}-1{{ end }}" data-hh-tab="{{ $i }}"><i class="fas {{ $s.icon }}" aria-hidden="true"></i><span>{{ $s.tab }}</span><b class="hh-progress" aria-hidden="true"></b></button>{{ end }}
+</div>
+<button type="button" class="hh-pause" data-hh-pause aria-label="Pause the slideshow" hidden><i class="fas fa-pause" aria-hidden="true"></i></button>
+</div>
+
+<div class="hh-stage">
+{{ range $i, $s := .slides }}
+<figure class="hh-slide{{ if eq $i 0 }} is-active{{ end }}" id="hh-panel-{{ $s.id }}" role="tabpanel" aria-labelledby="hh-tab-{{ $s.id }}"{{ if ne $i 0 }} aria-hidden="true" inert{{ end }}>
+<div class="hh-visual">
+<div class="hh-browser">
+<div class="hh-bar"><span class="hh-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="hh-url">{{ $s.site_label }}</span>{{ if $s.snippet }}<span class="hh-snippet"><i class="fas fa-code" aria-hidden="true"></i> 1 snippet</span>{{ end }}</div>
+<div class="hh-shot">
+<img src="/assets/images/{{ $dir }}/{{ $s.id }}-site-1440.webp" srcset="/assets/images/{{ $dir }}/{{ $s.id }}-site-960.webp 960w, /assets/images/{{ $dir }}/{{ $s.id }}-site-1440.webp 1440w" sizes="(max-width: 700px) 100vw, 840px" width="1440" height="900" alt="{{ $s.site_alt }}"{{ if eq $i 0 }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+{{ range $k, $p := $s.pins }}<span class="hh-pin hh-pin-{{ $p.side }}" style="--x: {{ $p.x }}%; --y: {{ $p.y }}%; --d: {{ $k }}" aria-hidden="true"><b></b><em>{{ $p.label }}</em></span>{{ end }}
+</div>
+</div>
+<div class="hh-phone">
+<div class="hh-phone-screen"><img src="/assets/images/{{ $dir }}/{{ $s.id }}-phone.webp" width="480" height="960" alt="{{ $s.phone_alt }}" loading="lazy"></div>
+<span class="hh-phone-label">{{ $s.phone }}</span>
+</div>
+</div>
+<figcaption class="hh-caption">
+<div class="hh-who"><strong>{{ $s.title }}</strong><span>{{ $s.business }} · {{ $s.kind }} · a demo business{{ with $s.theme }} on our free {{ . }} theme{{ end }}</span></div>
+<a class="hh-more" href="{{ $s.showcase }}">See {{ index (split $s.business " ") 0 }}'s showcase <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+</figcaption>
+</figure>
+{{ end }}
+</div>
+</div>
+<script src="/assets/js/home-hero.js" defer></script>
