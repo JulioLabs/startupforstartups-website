@@ -3031,8 +3031,13 @@ a.rp-industry:hover {
     background: var(--bg-secondary);
 }
 
-.cf-code {
+/* Centered column for the snippet and platform sections */
+.cf-narrow {
     max-width: 820px;
+    margin: 0 auto;
+}
+
+.cf-code {
     margin-top: 32px;
 }
 
@@ -3061,7 +3066,6 @@ a.rp-industry:hover {
 }
 
 .cf-note {
-    max-width: 820px;
     margin-top: 24px;
     color: var(--text-muted);
 }

@@ -1,0 +1,4 @@
+{{- /* {{< showcase-slider data="contact_form_examples" dir="contact-form" intro="..." label="..." >}}: the homepage
+       slider on a content page; data names a file in data/ with a slides list (see layouts/partials/showcase-slider.html). */ -}}
+{{- $data := index site.Data (.Get "data") -}}
+{{ partial "showcase-slider.html" (dict "slides" $data.slides "dir" (.Get "dir") "intro" (.Get "intro") "label" (.Get "label")) }}

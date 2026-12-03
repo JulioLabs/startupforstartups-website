@@ -26,23 +26,8 @@ Create the form, copy two short snippets and paste them into your site. No code 
 
 <div class="rp-small-note">30 days free. No credit card needed.</div>
 
-<!-- Product preview mock -->
-<div class="rp-preview">
-<div class="rp-preview-browser">
-<div class="rp-preview-bar">● ● ● &nbsp;&nbsp; yourbusiness.com/contact</div>
-<div class="rp-preview-body">
-<h3>Get in touch</h3>
-<p>Questions, quotes or bookings: send us a message and we'll reply today.</p>
-<div class="rp-preview-form">
-<strong>Contact us</strong>
-<div class="rp-preview-field"></div>
-<div class="rp-preview-field"></div>
-<div class="rp-preview-field"></div>
-<div class="rp-btn rp-btn-primary">Send message</div>
-</div>
-</div>
-</div>
-</div>
+<!-- Real contact pages on our demo businesses -->
+{{< showcase-slider data="contact_form_examples" dir="contact-form" intro="The contact form on our demo businesses' contact pages, each in its own brand" label="Contact form examples" >}}
 
 </div>
 </section>
@@ -88,6 +73,7 @@ Create the form, copy two short snippets and paste them into your site. No code 
 <!-- The code -->
 <section class="cf-section">
 <div class="container">
+<div class="cf-narrow">
 
 <div class="rp-eyebrow">What you paste</div>
 <h2 class="rp-h2">Two snippets.<br>Copy them from your dashboard.</h2>
@@ -109,11 +95,13 @@ Create the form, copy two short snippets and paste them into your site. No code 
 <p class="cf-note">Adding more widgets later, such as a banner or a survey? The head code is already there, so you only paste each new widget's one-line code.</p>
 
 </div>
+</div>
 </section>
 
 <!-- Platform guides -->
 <section class="pr-faq" id="platforms">
 <div class="container">
+<div class="cf-narrow">
 
 <div class="rp-eyebrow">Step by step</div>
 <h2 class="rp-h2">Where to paste it<br>on your website builder.</h2>
@@ -156,6 +144,7 @@ Create the form, copy two short snippets and paste them into your site. No code 
 <p>Look for a setting to add code to the site header, often called "custom code", "code injection" or "header scripts", for the head code. For the form code, use the builder's "HTML", "embed" or "custom code" block on the page. The form needs to sit directly on your page, so avoid blocks that wrap code in a separate frame.</p>
 </details>
 
+</div>
 </div>
 </div>
 </section>
