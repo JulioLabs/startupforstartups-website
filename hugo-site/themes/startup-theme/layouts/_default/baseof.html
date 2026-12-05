@@ -67,7 +67,8 @@
 
     {{- if hugo.IsProduction }}
     <!-- Google tag (gtag.js): Analytics and Google Ads, live site only, so the Hugo preview and screenshot runs stay out of the data.
-         The Ads tag stores the click ID from an ad (conversion linker); the sign-up conversion is sent from the app's onboarding. -->
+         The Google Ads tag (AW-16672307129) is loaded by this tag's settings in Google, not by its own config line: its
+         standalone script returns 404. It stores the click ID from an ad; the sign-up conversion is sent from the app's onboarding. -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-TH8732XWRW"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -75,7 +76,6 @@
       gtag('js', new Date());
 
       gtag('config', 'G-TH8732XWRW');
-      gtag('config', 'AW-16672307129');
     </script>
     {{- end }}
 
