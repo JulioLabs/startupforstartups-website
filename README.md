@@ -240,3 +240,7 @@ For questions about the website or theme:
 ---
 
 Built with ❤️ for the startup community using Hugo
+
+## License
+
+Proprietary. Copyright (c) 2026 Julio Labs (OPC) Pvt Ltd. All rights reserved. This code and content are not open source and may not be copied, modified or reused; see [LICENSE](LICENSE).
