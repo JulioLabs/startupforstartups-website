@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS and online store."
+description: "Tour demo businesses using every PresenceWave tool: a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -164,9 +164,19 @@ linkTitle: "Showcases"
 <div class="sc-chapter-head">
 <span class="sc-step"><i class="fas fa-laptop"></i></span>
 <div><div class="rp-eyebrow">Online businesses and single tools</div>
-<h2 class="rp-h2">Software, stores and the form builder.</h2></div>
+<h2 class="rp-h2">Software, courses, stores and the form builder.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/course-creators/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/course-creators.webp" alt="Paperlark Studio website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Course creators</span>
+<strong>Paperlark Studio</strong>
+<span class="sh-text">A course advice form, a live cohort waitlist, free lessons on a blog, a weekly newsletter and an after-course survey.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/saas/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/saas.webp" alt="CloudSync Pro website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
