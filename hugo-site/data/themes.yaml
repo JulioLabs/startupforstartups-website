@@ -27,6 +27,31 @@ industries:
         name: "Sunshine Spark"
         summary: "Bright and friendly single-page cleaning-service theme."
         pages: single
+  - id: course-creators
+    label: "Course creators"
+    showcase: /showcase/course-creators/
+    demo: "Paperlark Studio"
+    themes:
+      - id: syllabus
+        name: "Syllabus"
+        summary: "Editorial sales page for one flagship self-paced course with a study pace planner."
+        pages: single
+      - id: cohort
+        name: "Cohort"
+        summary: "Bold, dark page for live cohort courses and bootcamps with session times in each visitor's time zone."
+        pages: single
+      - id: campus
+        name: "Campus"
+        summary: "Friendly multi-page online school with a course catalog and a course finder."
+        pages: multi
+      - id: open-notebook
+        name: "Open Notebook"
+        summary: "Warm, newsletter-first creator homepage with a free lesson picker."
+        pages: single
+      - id: office-hours
+        name: "Office Hours"
+        summary: "Calm two-page site for tutors and coaches with a package builder."
+        pages: multi
   - id: dental-clinics
     label: "Dental & medical clinics"
     showcase: /showcase/dental-clinics/
