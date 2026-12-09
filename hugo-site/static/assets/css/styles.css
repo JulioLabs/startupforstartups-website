@@ -12,6 +12,8 @@
   --text-muted: #494949;
   --text-inverse: #FFFFFF;
   --accent-primary: #4e9a69;
+  /* Darker green for small text on white or light grey (WCAG AA 4.5:1) */
+  --accent-text: #2f7a4d;
   --accent-secondary: #059669;
   --border-color: #E2E8F0;
   --border-light: #CBD5E1;
@@ -797,7 +799,7 @@ p {
   text-align: left;
 }
 
-.footer-column h4 {
+.footer-column h2 {
   font-size: var(--font-size-base);
   font-weight: 600;
   margin-bottom: var(--spacing-sm);
@@ -1835,7 +1837,7 @@ p {
 
 .rp-step {
     font-size: 12px;
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-weight: 700;
     margin-bottom: 16px;
 }
@@ -2126,7 +2128,7 @@ p {
 
 .rp-final-cta .rp-btn-primary {
     background: white;
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 .rp-final-cta .rp-btn-primary:hover {
@@ -2825,7 +2827,7 @@ a.rp-industry:hover {
     margin-top: auto;
     padding-top: 12px;
     font-weight: 600;
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 /* === PRICING PAGE (/pricing/) — pr- prefixed, reuses the rp- sections === */
@@ -3453,7 +3455,7 @@ a.rp-industry:hover {
     flex: none;
     font-size: var(--font-size-sm);
     font-weight: 650;
-    color: var(--accent-secondary);
+    color: var(--accent-text);
     text-decoration: none;
 }
 
