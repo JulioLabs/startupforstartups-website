@@ -3251,6 +3251,10 @@ a.rp-industry:hover {
     transition: opacity 0.45s ease, visibility 0s linear 0.45s;
 }
 
+.hh-figure {
+    margin: 0;
+}
+
 .hh-slide.is-active {
     opacity: 1;
     visibility: visible;
