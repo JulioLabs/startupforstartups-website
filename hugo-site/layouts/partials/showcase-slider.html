@@ -1,7 +1,8 @@
 {{- /* Slider of demo-business screenshots, one slide per tab (the homepage hero, and guide pages through the
        showcase-slider shortcode). Takes a dict: slides (a list like data/home_hero.yaml), dir (the folder under
        static/assets/images/ with <id>-site-960/1440.webp and <id>-phone.webp), intro (the line above the tabs) and
-       label (the tab list's accessible name). Only one slider per page: home-hero.js drives the first [data-hh]. */ -}}
+       label (the tab list's accessible name). A slide's optional note replaces "a demo business on our free <theme> theme"
+       in the caption, and its optional more replaces the link text "See <name>'s showcase". Only one slider per page: home-hero.js drives the first [data-hh]. */ -}}
 {{- $dir := .dir -}}
 <div class="hh" data-hh>
 <p class="hh-intro">{{ .intro }}</p>
@@ -29,8 +30,8 @@
 </div>
 </div>
 <figcaption class="hh-caption">
-<div class="hh-who"><strong>{{ $s.title }}</strong><span>{{ $s.business }} · {{ $s.kind }} · a demo business{{ with $s.theme }} on our free {{ . }} theme{{ end }}</span></div>
-<a class="hh-more" href="{{ $s.showcase }}">See {{ index (split $s.business " ") 0 }}'s showcase <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+<div class="hh-who"><strong>{{ $s.title }}</strong><span>{{ $s.business }} · {{ $s.kind }} · {{ with $s.note }}{{ . }}{{ else }}a demo business{{ with $s.theme }} on our free {{ . }} theme{{ end }}{{ end }}</span></div>
+<a class="hh-more" href="{{ $s.showcase }}">{{ with $s.more }}{{ . }}{{ else }}See {{ index (split $s.business " ") 0 }}'s showcase{{ end }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
 </figcaption>
 </figure>
 {{ end }}

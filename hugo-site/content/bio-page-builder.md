@@ -21,23 +21,14 @@ Put your photo, a short bio, a "book a call" button and every link that matters 
 
 <div class="rp-hero-actions">
 <a href="https://app.presencewave.com" class="rp-btn rp-btn-primary">Create my bio page</a>
-<a href="#example" class="rp-btn rp-btn-secondary">See an example</a>
+<a href="#faq" class="rp-btn rp-btn-secondary">Common questions</a>
 </div>
 
 <div class="rp-small-note">Free for 30 days. No credit card needed.</div>
 
-</div>
-</section>
+<!-- Example bio pages, one per theme -->
+{{< showcase-slider data="bio_page_examples" dir="bio-page" intro="Six made-up people, each on a different theme with their own colors, fonts and links" label="Bio page examples" >}}
 
-<!-- Example -->
-<section class="sc-chapter" id="example">
-<div class="container">
-<div class="sc-copy">
-<div class="rp-eyebrow">Example</div>
-<h2 class="rp-h2">Maya Okafor, product designer.</h2>
-<p>Maya is a freelance designer and speaker. Her bio page has her portrait, two lines about what she does, a button to book a call, one to email her, and her portfolio, latest talk, newsletter, a free checklist, LinkedIn and Instagram. It lives at links.mayaokafor.presencewave.com, and it's the link in every social profile, talk slide and email signature. (Maya is a made-up example.)</p>
-</div>
-<a class="sc-frame" href="https://app.presencewave.com"><img src="/assets/images/bio-page/bio-page-split-screen.webp" alt="Personal bio page built with PresenceWave: portrait, name, short bio, book a call and email buttons, and six links" loading="lazy" width="1280" height="800"></a>
 </div>
 </section>
 
@@ -106,11 +97,7 @@ Put your photo, a short bio, a "book a call" button and every link that matters 
 <div class="sc-copy">
 <div class="rp-eyebrow">Six themes</div>
 <h2 class="rp-h2">Same content, a different look in one click.</h2>
-<p>Pick Basic, Split Screen, Aurora Gradient, Creator Grid, Minimal Mono or Bento Blocks, then change the colors and fonts with a live preview. Here is Maya's page in Minimal Mono and Bento Blocks.</p>
-</div>
-<div class="sc-pair">
-<div class="sc-frame"><img src="/assets/images/bio-page/bio-page-minimal.webp" alt="Bio page in the Minimal Mono theme: name, bio, two buttons and a list of links" loading="lazy" width="1280" height="800"></div>
-<div class="sc-frame"><img src="/assets/images/bio-page/bio-page-bento.webp" alt="Bio page in the Bento Blocks theme: links in blocks of different sizes" loading="lazy" width="1280" height="800"></div>
+<p>Pick Basic, Split Screen, Aurora Gradient, Creator Grid, Minimal Mono or Bento Blocks, then change the colors and fonts with a live preview. Every example above uses the same editor: only the theme, the colors, the font and the links change.</p>
 </div>
 </div>
 </section>
@@ -139,10 +126,9 @@ Put your photo, a short bio, a "book a call" button and every link that matters 
 </div>
 </section>
 
-<!-- Phone + more -->
+<!-- More -->
 <section class="sc-chapter sc-alt">
 <div class="container">
-<div class="sc-split">
 <div class="sc-copy">
 <div class="rp-eyebrow">And when you need more</div>
 <h2 class="rp-h2">Grow from a bio page into a website.</h2>
@@ -156,13 +142,11 @@ Put your photo, a short bio, a "book a call" button and every link that matters 
 </ul>
 <a href="/links/" class="rp-btn rp-btn-secondary">See all link page features</a>
 </div>
-<div class="sc-phone"><img src="/assets/images/bio-page/bio-page-phone.webp" alt="Bio page on a phone: portrait, name, bio, buttons and links" loading="lazy" width="780" height="1688"></div>
-</div>
 </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq">
+<section class="faq" id="faq">
 <div class="container">
 <div class="section-header">
 <h2 class="section-title">Bio page questions</h2>
