@@ -1,0 +1,85 @@
+# Bio page builder slider (/bio-page-builder/): six made-up people, one per links theme, each with their own colors,
+# fonts and drawn portrait, on a free <name>.presencewave.com address. Fields as in home_hero.yaml, plus:
+#   note: replaces "a demo business on our free <theme> theme" in the caption
+#   more: the text of the caption link (default "See <first word>'s showcase"); showcase is its URL
+# Images are in static/assets/images/bio-page/: <id>-site-960/1440.webp and <id>-phone.webp, made by
+# scripts/e2e/bio_page_demo.py (setup, then shots) in the app repo.
+slides:
+  - id: maya
+    tab: Designer
+    icon: fa-pen-nib
+    title: "Case studies, rates and a \"book a call\" button up front"
+    business: Maya Okafor
+    kind: "Product design consultant"
+    note: "a made-up example, Split Screen theme"
+    site_label: links.mayaokafor.presencewave.com
+    site_alt: "Maya Okafor's bio page in the Split Screen theme, in teal with DM Sans: portrait, bio, book a call and email buttons, case studies, services, a talk, a checklist, a newsletter and LinkedIn"
+    phone: The same page on a phone
+    phone_alt: "Maya Okafor's bio page on a phone"
+    showcase: https://app.presencewave.com
+    more: Make a page like this
+  - id: diego
+    tab: Musician
+    icon: fa-music
+    title: "Spotify, Apple Music, YouTube and the next gig in one place"
+    business: Diego Ramírez
+    kind: "Wedding and event musician"
+    note: "a made-up example, Aurora Gradient theme"
+    site_label: links.diegoramirezmusic.presencewave.com
+    site_alt: "Diego Ramírez's bio page in the Aurora Gradient theme with an animated orange and pink background: booking buttons, Spotify, Apple Music, YouTube, upcoming shows, wedding packages, SoundCloud and Instagram"
+    phone: The same page on a phone
+    phone_alt: "Diego Ramírez's bio page on a phone"
+    showcase: https://app.presencewave.com
+    more: Make a page like this
+  - id: priya
+    tab: Coach
+    icon: fa-compass
+    title: "Coaching packages, client stories and a free intro call"
+    business: Priya Nair
+    kind: "Career coach"
+    note: "a made-up example, Minimal Mono theme"
+    site_label: links.priyanaircoaching.presencewave.com
+    site_alt: "Priya Nair's bio page in the Minimal Mono theme, in warm cream and terracotta with Lora: 1:1 coaching, a group program, client stories, a free checklist, a podcast and LinkedIn"
+    phone: The same page on a phone
+    phone_alt: "Priya Nair's bio page on a phone"
+    showcase: https://app.presencewave.com
+    more: Make a page like this
+  - id: tom
+    tab: Consultant
+    icon: fa-chart-line
+    title: "Services, a free calculator, a podcast and his articles"
+    business: Tom Becker
+    kind: "B2B sales consultant"
+    note: "a made-up example, Creator Grid theme"
+    site_label: links.tombecker.presencewave.com
+    site_alt: "Tom Becker's bio page in the Creator Grid theme, in orange with Space Grotesk: services, a pipeline calculator, client results, a podcast, Medium articles and LinkedIn in a grid"
+    phone: The same page on a phone
+    phone_alt: "Tom Becker's bio page on a phone"
+    showcase: https://app.presencewave.com
+    more: Make a page like this
+  - id: aiko
+    tab: Artist
+    icon: fa-palette
+    title: "An Etsy shop, classes and drop reminders"
+    business: Aiko Tanaka
+    kind: "Ceramic artist"
+    note: "a made-up example, Bento Blocks theme"
+    site_label: links.aikotanakaceramics.presencewave.com
+    site_alt: "Aiko Tanaka's bio page in the Bento Blocks theme, in sage green with Karla: Etsy shop, wheel classes, drop reminders, café orders, Instagram and Pinterest in blocks of different sizes"
+    phone: The same page on a phone
+    phone_alt: "Aiko Tanaka's bio page on a phone"
+    showcase: https://app.presencewave.com
+    more: Make a page like this
+  - id: sam
+    tab: Trainer
+    icon: fa-dumbbell
+    title: "Training plans, a free workout and WhatsApp booking"
+    business: Sam Rivers
+    kind: "Personal trainer"
+    note: "a made-up example, Basic theme in dark colors"
+    site_label: links.samriverstraining.presencewave.com
+    site_alt: "Sam Rivers's bio page in the Basic theme, dark navy with lime green and Barlow: 1:1 training, an online plan, a free workout, client results, YouTube and TikTok"
+    phone: The same page on a phone
+    phone_alt: "Sam Rivers's bio page on a phone"
+    showcase: https://app.presencewave.com
+    more: Make a page like this
