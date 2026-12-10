@@ -15,7 +15,8 @@
 
 <div class="hh-stage">
 {{ range $i, $s := .slides }}
-<figure class="hh-slide{{ if eq $i 0 }} is-active{{ end }}" id="hh-panel-{{ $s.id }}" role="tabpanel" aria-labelledby="hh-tab-{{ $s.id }}"{{ if ne $i 0 }} aria-hidden="true" inert{{ end }}>
+<div class="hh-slide{{ if eq $i 0 }} is-active{{ end }}" id="hh-panel-{{ $s.id }}" role="tabpanel" aria-labelledby="hh-tab-{{ $s.id }}"{{ if ne $i 0 }} aria-hidden="true" inert{{ end }}>
+<figure class="hh-figure">
 <div class="hh-visual">
 <div class="hh-browser">
 <div class="hh-bar"><span class="hh-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="hh-url">{{ $s.site_label }}</span>{{ if $s.snippet }}<span class="hh-snippet"><i class="fas fa-code" aria-hidden="true"></i> 1 snippet</span>{{ end }}</div>
@@ -34,6 +35,7 @@
 <a class="hh-more" href="{{ $s.showcase }}">{{ with $s.more }}{{ . }}{{ else }}See {{ index (split $s.business " ") 0 }}'s showcase{{ end }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
 </figcaption>
 </figure>
+</div>
 {{ end }}
 </div>
 </div>
