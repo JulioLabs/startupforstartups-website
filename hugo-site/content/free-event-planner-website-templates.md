@@ -44,8 +44,10 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <div class="sc-copy">
 <h3>Ever After: for wedding planners</h3>
 <p>A romantic, blush-and-ivory single-page template. Couples pick their wedding date and see straight away whether it's open, has one spot left or is booked, and "Ask us to hold it" carries the date into the inquiry. It also has three planning packages with starting prices, a four-step process, real weddings and an about section.</p>
+<div class="rp-actions">
 <a href="https://juliolabs.github.io/presencewave-themes/event-planners/ever-after/" class="rp-btn rp-btn-primary" target="_blank" rel="noopener">Live preview</a>
 <a href="https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-ever-after.zip" class="rp-btn rp-btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download</a>
+</div>
 </div>
 <a class="sc-frame" href="https://juliolabs.github.io/presencewave-themes/event-planners/ever-after/#date" target="_blank" rel="noopener"><img src="/assets/images/event-planner-templates/ever-after-tool.webp" alt="Ever After wedding planner template: date check showing one spot left on Saturday, May 29, with an Ask us to hold it button" loading="lazy" width="1280" height="786"></a>
 </div>
@@ -54,8 +56,10 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <div class="sc-copy">
 <h3>Black Tie: for luxury and destination planners</h3>
 <p>A dark, gold multi-page template with home, services, portfolio and contact pages. Its planning estimate turns a guest count, a planning level and extras such as a welcome party or bespoke stationery into an estimated fee range, and "Discuss this estimate" carries it to the consultation form.</p>
+<div class="rp-actions">
 <a href="https://juliolabs.github.io/presencewave-themes/event-planners/black-tie/" class="rp-btn rp-btn-primary" target="_blank" rel="noopener">Live preview</a>
 <a href="https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-black-tie.zip" class="rp-btn rp-btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download</a>
+</div>
 </div>
 <a class="sc-frame" href="https://juliolabs.github.io/presencewave-themes/event-planners/black-tie/services.html#estimate" target="_blank" rel="noopener"><img src="/assets/images/event-planner-templates/black-tie-tool.webp" alt="Black Tie luxury event planner template: planning estimate with a guest slider, planning levels, extras and an estimated fee range" loading="lazy" width="1280" height="911"></a>
 </div>
@@ -64,8 +68,10 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <div class="sc-copy">
 <h3>Confetti: for party and corporate planners</h3>
 <p>A bold, colorful single-page template. Its event picker asks for the occasion (a birthday, a corporate event, a shower, a holiday party, a milestone or a product launch) and the size of the crowd, then shows the recommended package, what's included and the planning timeline. It also has past parties, reviews and an FAQ.</p>
+<div class="rp-actions">
 <a href="https://juliolabs.github.io/presencewave-themes/event-planners/confetti/" class="rp-btn rp-btn-primary" target="_blank" rel="noopener">Live preview</a>
 <a href="https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-confetti.zip" class="rp-btn rp-btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download</a>
+</div>
 </div>
 <a class="sc-frame" href="https://juliolabs.github.io/presencewave-themes/event-planners/confetti/#picker" target="_blank" rel="noopener"><img src="/assets/images/event-planner-templates/confetti-tool.webp" alt="Confetti party planner template: event picker recommending a package with what's included and a planning timeline" loading="lazy" width="1280" height="1248"></a>
 </div>
@@ -74,8 +80,10 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <div class="sc-copy">
 <h3>Meadow Hall: for event venues</h3>
 <p>An editorial multi-page template for barn, garden and countryside venues, with home, spaces, gallery and visit pages. Its capacity finder takes a guest count and the kind of gathering and shows which spaces fit and how snug they'll feel, with a "Tour this space" link to the tour booking form. It also has seasonal starting prices and a gallery.</p>
+<div class="rp-actions">
 <a href="https://juliolabs.github.io/presencewave-themes/event-planners/meadow-hall/" class="rp-btn rp-btn-primary" target="_blank" rel="noopener">Live preview</a>
 <a href="https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-meadow-hall.zip" class="rp-btn rp-btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download</a>
+</div>
 </div>
 <a class="sc-frame" href="https://juliolabs.github.io/presencewave-themes/event-planners/meadow-hall/spaces.html#capacity" target="_blank" rel="noopener"><img src="/assets/images/event-planner-templates/meadow-hall-tool.webp" alt="Meadow Hall event venue template: capacity finder showing which spaces fit 120 guests for a seated dinner" loading="lazy" width="1280" height="859"></a>
 </div>
@@ -84,8 +92,10 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <div class="sc-copy">
 <h3>Petal &amp; Frame: for florists and photographers</h3>
 <p>A clean, minimal single-page template for wedding vendors. Its budget planner splits a couple's total budget across the usual categories, with a per-guest figure for catering and your own categories highlighted, and "Ask what that gets you" carries your share into the booking inquiry. It also has recent work and price lists.</p>
+<div class="rp-actions">
 <a href="https://juliolabs.github.io/presencewave-themes/event-planners/petal-and-frame/" class="rp-btn rp-btn-primary" target="_blank" rel="noopener">Live preview</a>
 <a href="https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-petal-and-frame.zip" class="rp-btn rp-btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download</a>
+</div>
 </div>
 <a class="sc-frame" href="https://juliolabs.github.io/presencewave-themes/event-planners/petal-and-frame/#budget" target="_blank" rel="noopener"><img src="/assets/images/event-planner-templates/petal-and-frame-tool.webp" alt="Petal & Frame wedding vendor template: budget planner splitting a $30,000 budget across venue, catering, photography, flowers and more" loading="lazy" width="1280" height="936"></a>
 </div>
