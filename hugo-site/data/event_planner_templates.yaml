@@ -1,0 +1,71 @@
+# Free event planner website templates slider (/free-event-planner-website-templates/): one slide per theme in
+# presencewave-themes/event-planners. Fields as in home_hero.yaml, plus note/more as in bio_page_examples.yaml.
+# Images are in static/assets/images/event-planner-templates/: <id>-site-960/1440.webp (home page at 1440×900),
+# <id>-phone.webp (320×640 at 1.5x) and <id>-tool.webp (the theme's booking tool, 1280 wide), taken from the
+# themes repo with Playwright.
+slides:
+  - id: ever-after
+    tab: Weddings
+    icon: fa-ring
+    title: "A date check that tells couples if their wedding date is still open"
+    business: Ever After
+    kind: "Wedding planners"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/event-planners/ever-after
+    site_alt: "Ever After wedding planner website template in blush and ivory: hero, a check-your-date button and the next open Saturday"
+    phone: The same theme on a phone
+    phone_alt: "Ever After wedding planner template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/event-planners/ever-after/
+    more: Live preview
+  - id: black-tie
+    tab: Luxury
+    icon: fa-gem
+    title: "A planning estimate from guest count, service level and extras"
+    business: Black Tie
+    kind: "Luxury and destination planners"
+    note: "a free multi-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/event-planners/black-tie
+    site_alt: "Black Tie luxury event planner website template, dark with gold accents: hero with estimate and portfolio buttons and a featured-in strip"
+    phone: The same theme on a phone
+    phone_alt: "Black Tie luxury event planner template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/event-planners/black-tie/
+    more: Live preview
+  - id: confetti
+    tab: Parties
+    icon: fa-champagne-glasses
+    title: "An event picker that recommends a package and a planning timeline"
+    business: Confetti
+    kind: "Party and corporate event planners"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/event-planners/confetti
+    site_alt: "Confetti party planner website template in bold coral, teal and yellow: hero with plan-my-event button and a scrolling list of occasions"
+    phone: The same theme on a phone
+    phone_alt: "Confetti party planner template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/event-planners/confetti/
+    more: Live preview
+  - id: meadow-hall
+    tab: Venues
+    icon: fa-tree
+    title: "A capacity finder that shows which spaces fit the guest count"
+    business: Meadow Hall
+    kind: "Barn and garden event venues"
+    note: "a free multi-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/event-planners/meadow-hall
+    site_alt: "Meadow Hall event venue website template in green and terracotta: barn illustration, find-your-space and book-a-tour buttons, venue facts"
+    phone: The same theme on a phone
+    phone_alt: "Meadow Hall event venue template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/event-planners/meadow-hall/
+    more: Live preview
+  - id: petal-and-frame
+    tab: Vendors
+    icon: fa-camera-retro
+    title: "A wedding budget planner that shows couples what flowers and photos cost"
+    business: Petal & Frame
+    kind: "Wedding florists and photographers"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/event-planners/petal-and-frame
+    site_alt: "Petal & Frame wedding vendor website template, clean and minimal: hero, check-availability and plan-your-budget buttons, recent work"
+    phone: The same theme on a phone
+    phone_alt: "Petal & Frame wedding vendor template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/event-planners/petal-and-frame/
+    more: Live preview

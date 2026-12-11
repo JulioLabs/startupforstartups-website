@@ -262,7 +262,10 @@ Turn "is our date open?" into booked weddings, fill your open dates, hear how ev
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free event planner and wedding website themes.</h2>
 <p>Ever After, Black Tie, Confetti, Meadow Hall and Petal &amp; Frame: responsive themes with a date availability check, a planning estimate, an event picker, a venue capacity finder, or a wedding budget planner built in. Free to use with attribution.</p>
+<div class="rp-actions">
+<a href="/free-event-planner-website-templates/" class="rp-btn rp-btn-secondary">Compare the free templates</a>
 <a href="/themes/#event-planners" class="rp-btn rp-btn-secondary">Browse the themes</a>
+</div>
 </div>
 </div>
 </section>

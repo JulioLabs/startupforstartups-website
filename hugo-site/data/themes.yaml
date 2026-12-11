@@ -81,6 +81,8 @@ industries:
     label: "Event planners"
     showcase: /showcase/event-planners/
     demo: "Hollis & Rowe Events"
+    guide: /free-event-planner-website-templates/
+    guide_label: "Free event planner templates guide"
     themes:
       - id: ever-after
         name: "Ever After"
