@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/tutoring-centers/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/tutoring-centers.webp" alt="Kestrel Learning Center website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Tutoring centers</span>
+<strong>Kestrel Learning Center</strong>
+<span class="sh-text">Free assessment requests, a new term banner, a summer program waitlist, an end-of-term parent survey and QR codes on report-card folders.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/pet-services/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/pet-services.webp" alt="Bramble &amp; Bone Pet Care website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
