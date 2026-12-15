@@ -329,3 +329,28 @@ industries:
         name: "Maison"
         summary: "Dark, editorial multi-page theme for luxury salons with a color consultation that shows a price range."
         pages: multi
+  - id: tutoring-centers
+    label: "Tutoring & learning centers"
+    showcase: /showcase/tutoring-centers/
+    demo: "Kestrel Learning Center"
+    themes:
+      - id: chalkboard
+        name: "Chalkboard"
+        summary: "Friendly multi-page theme for tutoring centers with a program finder by grade, subject and goal."
+        pages: multi
+      - id: gold-star
+        name: "Gold Star"
+        summary: "Bright, playful landing page for early reading and math centers with a one-minute skills check."
+        pages: single
+      - id: test-day
+        name: "Test Day"
+        summary: "Bold, dark landing page for SAT and ACT prep with a study plan builder and a test-day countdown."
+        pages: single
+      - id: after-bell
+        name: "After Bell"
+        summary: "Warm landing page for after-school programs with a week planner and the monthly price, sibling discount included."
+        pages: single
+      - id: study-hall
+        name: "Study Hall"
+        summary: "Calm, editorial landing page for independent tutors with a finder for open session times."
+        pages: single
