@@ -248,6 +248,18 @@ Capture more enquiries, promote your offers, understand your customers and bring
 </div>
 </section>
 
+<!-- Free themes -->
+<section class="sc-chapter">
+<div class="container">
+<div class="sc-copy">
+<div class="rp-eyebrow">Need a new website?</div>
+<h2 class="rp-h2">Five free cleaning service website themes.</h2>
+<p>Afterglow, Citrus &amp; Co., Gridline Clean, Noir &amp; Neat and Sunshine Spark: responsive themes for home and commercial cleaners, from a bright one-page site to a multi-page site for facility contracts, with a before/after reveal and a quote builder in Afterglow. Free to use, MIT licensed.</p>
+<a href="/themes/#cleaning-services" class="rp-btn rp-btn-secondary">Browse the themes</a>
+</div>
+</div>
+</section>
+
 <!-- Final CTA -->
 <section class="rp-final-cta">
 <div class="container">

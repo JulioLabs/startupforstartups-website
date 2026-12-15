@@ -24,7 +24,7 @@ linkTitle: "Salons, barbers and spas"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>hazel &amp; hue — home page</em></div>
 <img src="/assets/images/showcase/salons-spas/01-website-hero.webp" alt="Hazel &amp; Hue Salon website with a PresenceWave new-client offer banner, cookie notice, rebooking poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Hazel &amp; Hue is a demo business we built for this page. Its website uses Golden Hour, one of our <a href="https://github.com/JulioLabs/presencewave-themes/tree/main/salons-spas">five free salon, barber and spa themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
+<p class="sc-note">Hazel &amp; Hue is a demo business we built for this page. Its website uses Golden Hour, one of our <a href="/themes/#salons-spas">five free salon, barber and spa themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
 </div>
 </section>
 

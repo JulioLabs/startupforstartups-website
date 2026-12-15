@@ -24,7 +24,7 @@ linkTitle: "Fitness studios"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>pulsehouse — home page</em></div>
 <img src="/assets/images/showcase/fitness-studios/01-website-hero.webp" alt="Pulsehouse Fitness website with a PresenceWave intro offer banner, cookie notice, quick poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Pulsehouse is a demo business we built for this page. Its website uses Afterburn, one of our <a href="https://github.com/JulioLabs/presencewave-themes/tree/main/fitness-studios">five free fitness studio themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
+<p class="sc-note">Pulsehouse is a demo business we built for this page. Its website uses Afterburn, one of our <a href="/themes/#fitness-studios">five free fitness studio themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
 </div>
 </section>
 

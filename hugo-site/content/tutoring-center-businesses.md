@@ -262,7 +262,7 @@ Turn worried parents into booked assessments, fill next term before it's announc
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free tutoring center website themes.</h2>
-<p>Chalkboard, Gold Star, Test Day, After Bell and Study Hall: responsive themes with a program finder, a reading and math check, a study plan with a test-day countdown, an after-school week planner or a finder for open session times built in. Free to use with attribution.</p>
+<p>Chalkboard, Gold Star, Test Day, After Bell and Study Hall: responsive themes with a program finder, a reading and math check, a study plan with a test-day countdown, an after-school week planner or a finder for open session times built in. Free to use, MIT licensed.</p>
 <a href="/themes/#tutoring-centers" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>

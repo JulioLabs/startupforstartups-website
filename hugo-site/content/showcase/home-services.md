@@ -24,7 +24,7 @@ linkTitle: "Home services"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>copperline — home page</em></div>
 <img src="/assets/images/showcase/home-services/01-website-hero.webp" alt="Copperline Home Services website with a PresenceWave tune-up offer banner, cookie notice, quick poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Copperline is a demo business we built for this page. Its website uses Dispatch, one of our <a href="https://github.com/JulioLabs/presencewave-themes/tree/main/home-services">five free home services themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
+<p class="sc-note">Copperline is a demo business we built for this page. Its website uses Dispatch, one of our <a href="/themes/#home-services">five free home services themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
 </div>
 </section>
 

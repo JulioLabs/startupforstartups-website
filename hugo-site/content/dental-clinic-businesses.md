@@ -260,7 +260,7 @@ Welcome new patients, promote a new-patient offer, hear how every visit went and
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free dental and medical clinic website themes.</h2>
-<p>Fresh Mint, Clear Smile, Little Molars, Steady Care and Motion Lab: responsive themes with an insurance check, a smile cost estimator, a first-visit guide for parents, an open-now status with the walk-in wait, or a "where does it hurt?" picker built in. Free to use with attribution.</p>
+<p>Fresh Mint, Clear Smile, Little Molars, Steady Care and Motion Lab: responsive themes with an insurance check, a smile cost estimator, a first-visit guide for parents, an open-now status with the walk-in wait, or a "where does it hurt?" picker built in. Free to use, MIT licensed.</p>
 <a href="/themes/#dental-clinics" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>

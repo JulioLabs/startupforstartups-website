@@ -260,7 +260,7 @@ Win listings with home value requests, capture buyers, fill your open houses, he
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free real estate agent website themes.</h2>
-<p>Front Porch, Skyline, Open Door, Common Ground and Keystone: responsive themes with a home value estimate, a listing search, open house RSVPs with add-to-calendar, a neighborhood compare, or a mortgage payment calculator built in. Free to use with attribution.</p>
+<p>Front Porch, Skyline, Open Door, Common Ground and Keystone: responsive themes with a home value estimate, a listing search, open house RSVPs with add-to-calendar, a neighborhood compare, or a mortgage payment calculator built in. Free to use, MIT licensed.</p>
 <a href="/themes/#real-estate" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>

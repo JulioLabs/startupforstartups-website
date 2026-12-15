@@ -263,7 +263,7 @@ Turn worried pet parents into new clients, fill holiday boarding before it's ann
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free pet services website themes.</h2>
-<p>Good Day, Suds &amp; Scissors, Pack House, Leash &amp; Stroll and Whisker Lodge: responsive themes with a visit planner, a groom estimator, a boarding stay calculator, a neighborhood check, or a cat suite picker built in. Free to use with attribution.</p>
+<p>Good Day, Suds &amp; Scissors, Pack House, Leash &amp; Stroll and Whisker Lodge: responsive themes with a visit planner, a groom estimator, a boarding stay calculator, a neighborhood check, or a cat suite picker built in. Free to use, MIT licensed.</p>
 <a href="/themes/#pet-services" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>

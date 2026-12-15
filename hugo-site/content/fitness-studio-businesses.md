@@ -257,8 +257,8 @@ Book more free classes, promote your intro offers, hear how new members are gett
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free fitness studio website themes.</h2>
-<p>Afterburn, Stillpoint, Ironworks, Personal Best and Neighborhood Gym: responsive themes with a class schedule, a filterable timetable, a membership comparison, a goal finder or a family membership builder built in. Free to use with attribution.</p>
-<a href="https://github.com/JulioLabs/presencewave-themes/tree/main/fitness-studios" class="rp-btn rp-btn-secondary">Browse the themes</a>
+<p>Afterburn, Stillpoint, Ironworks, Personal Best and Neighborhood Gym: responsive themes with a class schedule, a filterable timetable, a membership comparison, a goal finder or a family membership builder built in. Free to use, MIT licensed.</p>
+<a href="/themes/#fitness-studios" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>
 </section>

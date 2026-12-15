@@ -255,8 +255,8 @@ Capture more quote requests, promote your seasonal offers, understand your custo
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free lawn care website themes.</h2>
-<p>Fairway, Groundwork, Meadow &amp; Mow, Evergreen Estate and Four Seasons: responsive themes with a quote builder, a service-area check or a seasonal plan picker built in. Free to use with attribution.</p>
-<a href="https://github.com/JulioLabs/presencewave-themes/tree/main/lawn-care" class="rp-btn rp-btn-secondary">Browse the themes</a>
+<p>Fairway, Groundwork, Meadow &amp; Mow, Evergreen Estate and Four Seasons: responsive themes with a quote builder, a service-area check or a seasonal plan picker built in. Free to use, MIT licensed.</p>
+<a href="/themes/#lawn-care" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>
 </section>

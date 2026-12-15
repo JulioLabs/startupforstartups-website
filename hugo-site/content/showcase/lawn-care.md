@@ -24,7 +24,7 @@ linkTitle: "Lawn care"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>greenstripe — home page</em></div>
 <img src="/assets/images/showcase/lawn-care/01-website-hero.webp" alt="Greenstripe Lawn Co. website with a PresenceWave offer banner, cookie notice, quick poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Greenstripe is a demo business we built for this page. Its website uses Fairway, one of our <a href="https://github.com/JulioLabs/presencewave-themes/tree/main/lawn-care">five free lawn care themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
+<p class="sc-note">Greenstripe is a demo business we built for this page. Its website uses Fairway, one of our <a href="/themes/#lawn-care">five free lawn care themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
 </div>
 </section>
 

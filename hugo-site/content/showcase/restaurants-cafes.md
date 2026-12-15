@@ -24,7 +24,7 @@ linkTitle: "Restaurants and cafés"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>marigold — home page</em></div>
 <img src="/assets/images/showcase/restaurants-cafes/01-website-hero.webp" alt="Marigold Corner Café website with a PresenceWave early bird banner, cookie notice, quick poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Marigold is a demo business we built for this page. Its website uses Daybreak, one of our <a href="https://github.com/JulioLabs/presencewave-themes/tree/main/restaurants-cafes">five free restaurant and café themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
+<p class="sc-note">Marigold is a demo business we built for this page. Its website uses Daybreak, one of our <a href="/themes/#restaurants-cafes">five free restaurant and café themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
 </div>
 </section>
 

@@ -24,7 +24,7 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <a href="#faq" class="rp-btn rp-btn-secondary">Common questions</a>
 </div>
 
-<div class="rp-small-note">Plain HTML, CSS and JavaScript. Free with attribution, no sign-up needed to download.</div>
+<div class="rp-small-note">Plain HTML, CSS and JavaScript. Free and MIT licensed, no sign-up needed to download.</div>
 
 <!-- One slide per template -->
 {{< showcase-slider data="event_planner_templates" dir="event-planner-templates" intro="Five free templates, each for a different kind of event business" label="Event planner website templates" >}}
@@ -229,7 +229,7 @@ Five responsive templates for wedding planners, luxury and destination planners,
 <div class="faq-grid">
 <div class="faq-item">
 <h3>Are these event planner website templates really free?</h3>
-<p>Yes. All five are free to download and use for your business with attribution to presencewave.com. You don't need an account to download them.</p>
+<p>Yes. All five are free to download and use for your business or your clients' under the MIT license. A credit link to presencewave.com is appreciated but not required. You don't need an account to download them.</p>
 </div>
 <div class="faq-item">
 <h3>What do I need to edit them?</h3>
