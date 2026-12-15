@@ -24,7 +24,7 @@ linkTitle: "Cleaning services"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>havenly — home page</em></div>
 <img src="/assets/images/showcase/cleaning/01-website-hero.webp" alt="Havenly Home Care website with a PresenceWave offer banner, cookie notice, quick poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Havenly is a demo business we built for this page. The website is theirs; everything with a PresenceWave label below was added without touching their site's code beyond one snippet.</p>
+<p class="sc-note">Havenly is a demo business we built for this page. The website is theirs; everything with a PresenceWave label below was added without touching their site's code beyond one snippet. Need a new website? Start from one of our <a href="/themes/#cleaning-services">five free cleaning service themes</a>.</p>
 </div>
 </section>
 

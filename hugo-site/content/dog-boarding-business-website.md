@@ -100,7 +100,7 @@ Start from a free dog boarding website theme with a stay calculator built in, th
 <div class="rp-eyebrow">Free dog boarding website theme</div>
 <h2 class="rp-h2">Pack House: a theme made for daycare and boarding.</h2>
 <p>A bold, responsive multi-page theme with home, daycare, boarding and contact pages. The boarding page has a stay calculator: owners pick drop-off and pick-up dates, the number of dogs, the suite, daily daycare play and a bath, and see an itemized estimate with holiday nights added automatically. The estimate carries over to the contact page, so every request arrives with the details filled in.</p>
-<p>Plain HTML, CSS and JavaScript: change the colors at the top of the stylesheet and your suites, prices and holiday dates at the top of the script. Free to use with attribution.</p>
+<p>Plain HTML, CSS and JavaScript: change the colors at the top of the stylesheet and your suites, prices and holiday dates at the top of the script. Free to use, MIT licensed.</p>
 <a href="https://juliolabs.github.io/presencewave-themes/pet-services/pack-house/" class="rp-btn rp-btn-primary" target="_blank" rel="noopener">Live preview</a>
 <a href="https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-pack-house.zip" class="rp-btn rp-btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download</a>
 </div>
@@ -217,7 +217,7 @@ Start from a free dog boarding website theme with a stay calculator built in, th
 <div class="faq-grid">
 <div class="faq-item">
 <h3>Is the dog boarding website theme really free?</h3>
-<p>Yes. Pack House is free to download and use for your business, with attribution to presencewave.com. You get the full HTML, CSS and JavaScript to host anywhere.</p>
+<p>Yes. Pack House is free to download and use for your business under the MIT license; a credit link to presencewave.com is appreciated but not required. You get the full HTML, CSS and JavaScript to host anywhere.</p>
 </div>
 <div class="faq-item">
 <h3>Do I need to know how to code?</h3>

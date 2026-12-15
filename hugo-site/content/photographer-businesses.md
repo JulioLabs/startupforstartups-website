@@ -261,7 +261,7 @@ Turn people admiring your work into booked sessions, fill every mini-session day
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free photographer website themes.</h2>
-<p>Golden Hour, Darkroom, Studio North, Vow &amp; Veil and Wild Trail: responsive themes with a mini-session booker, a portfolio lightbox, a headshot quote, a wedding coverage builder, or a golden hour planner built in. Free to use with attribution.</p>
+<p>Golden Hour, Darkroom, Studio North, Vow &amp; Veil and Wild Trail: responsive themes with a mini-session booker, a portfolio lightbox, a headshot quote, a wedding coverage builder, or a golden hour planner built in. Free to use, MIT licensed.</p>
 <a href="/themes/#photographers" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>

@@ -256,8 +256,8 @@ Fill more seats on every departure, promote your early booking offers, hear how 
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free group tour website themes.</h2>
-<p>Getaway Club, Basecamp, Itinerary, Private Groups and Grand Tour: responsive themes with a departure calendar, a trip finder, a day-by-day itinerary, a group quote builder or a journey comparison built in. Free to use with attribution.</p>
-<a href="https://github.com/JulioLabs/presencewave-themes/tree/main/group-tours" class="rp-btn rp-btn-secondary">Browse the themes</a>
+<p>Getaway Club, Basecamp, Itinerary, Private Groups and Grand Tour: responsive themes with a departure calendar, a trip finder, a day-by-day itinerary, a group quote builder or a journey comparison built in. Free to use, MIT licensed.</p>
+<a href="/themes/#group-tours" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>
 </section>

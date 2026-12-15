@@ -55,8 +55,8 @@ image: "/assets/images/og/themes.jpg"
 </div>
 <div class="sc-card">
 <i class="fas fa-heart"></i>
-<h3>Free with attribution</h3>
-<p>Use and adapt them for your own business or your clients'. Just keep the credit to <a href="https://presencewave.com">presencewave.com</a>.</p>
+<h3>Free and MIT licensed</h3>
+<p>Use and adapt them for your own business or your clients'. Keep the license notice that comes with each download; a credit link to <a href="https://presencewave.com">presencewave.com</a> is appreciated but not required.</p>
 </div>
 </div>
 </div>

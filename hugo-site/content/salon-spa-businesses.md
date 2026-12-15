@@ -260,8 +260,8 @@ Promote new-client offers, take wedding and event requests, hear how every appoi
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free salon, barber and spa website themes.</h2>
-<p>Golden Hour, Sharp &amp; Steady, Still Water, Bloom Bar and Maison: responsive themes with prices by stylist level, a walk-in board, a spa day builder, a three-step booking request or a color consultation estimate built in. Free to use with attribution.</p>
-<a href="https://github.com/JulioLabs/presencewave-themes/tree/main/salons-spas" class="rp-btn rp-btn-secondary">Browse the themes</a>
+<p>Golden Hour, Sharp &amp; Steady, Still Water, Bloom Bar and Maison: responsive themes with prices by stylist level, a walk-in board, a spa day builder, a three-step booking request or a color consultation estimate built in. Free to use, MIT licensed.</p>
+<a href="/themes/#salons-spas" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>
 </section>

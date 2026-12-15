@@ -24,7 +24,7 @@ linkTitle: "Group tours"
 <div class="sc-frame-bar"><span></span><span></span><span></span><em>wayfarer — home page</em></div>
 <img src="/assets/images/showcase/group-tours/01-website-hero.webp" alt="Wayfarer Group Journeys website with a PresenceWave early booking banner, cookie notice, quick poll and feedback tab" loading="eager" width="1440" height="900">
 </div>
-<p class="sc-note">Wayfarer is a demo business we built for this page. Its website uses Getaway Club, one of our <a href="https://github.com/JulioLabs/presencewave-themes/tree/main/group-tours">five free group tour themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
+<p class="sc-note">Wayfarer is a demo business we built for this page. Its website uses Getaway Club, one of our <a href="/themes/#group-tours">five free group tour themes</a>; everything with a PresenceWave label below was added with one snippet.</p>
 </div>
 </section>
 

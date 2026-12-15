@@ -257,8 +257,8 @@ Get more service requests, promote seasonal tune-ups, hear how every visit went 
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free home services website themes.</h2>
-<p>Dispatch, Pipeline, Comfort Air, Live Wire and Handy Crew: responsive themes with a ZIP code service-area check, an upfront price guide, a maintenance plan builder, a project estimator or a book-a-visit picker built in. Free to use with attribution.</p>
-<a href="https://github.com/JulioLabs/presencewave-themes/tree/main/home-services" class="rp-btn rp-btn-secondary">Browse the themes</a>
+<p>Dispatch, Pipeline, Comfort Air, Live Wire and Handy Crew: responsive themes with a ZIP code service-area check, an upfront price guide, a maintenance plan builder, a project estimator or a book-a-visit picker built in. Free to use, MIT licensed.</p>
+<a href="/themes/#home-services" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>
 </section>

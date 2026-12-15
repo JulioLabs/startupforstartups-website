@@ -259,8 +259,8 @@ Promote specials, take catering and big-table requests, hear how every visit wen
 <div class="sc-copy">
 <div class="rp-eyebrow">Need a new website?</div>
 <h2 class="rp-h2">Five free restaurant and café website themes.</h2>
-<p>Daybreak, Trattoria, Night Market, Pour Over and Supper Club: responsive themes with an open-now badge and dietary menu filter, a table request picker, a where-to-find-us schedule, a coffee subscription builder or a private event estimator built in. Free to use with attribution.</p>
-<a href="https://github.com/JulioLabs/presencewave-themes/tree/main/restaurants-cafes" class="rp-btn rp-btn-secondary">Browse the themes</a>
+<p>Daybreak, Trattoria, Night Market, Pour Over and Supper Club: responsive themes with an open-now badge and dietary menu filter, a table request picker, a where-to-find-us schedule, a coffee subscription builder or a private event estimator built in. Free to use, MIT licensed.</p>
+<a href="/themes/#restaurants-cafes" class="rp-btn rp-btn-secondary">Browse the themes</a>
 </div>
 </div>
 </section>
