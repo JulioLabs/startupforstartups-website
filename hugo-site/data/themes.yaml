@@ -354,3 +354,28 @@ industries:
         name: "Study Hall"
         summary: "Calm, editorial landing page for independent tutors with a finder for open session times."
         pages: single
+  - id: moving-companies
+    label: "Moving companies"
+    showcase: /showcase/moving-companies/
+    demo: "Lantern Hill Moving"
+    themes:
+      - id: box-and-dolly
+        name: "Box & Dolly"
+        summary: "Friendly multi-page theme for local movers with a move cost estimator for the crew, hours and price."
+        pages: multi
+      - id: long-haul
+        name: "Long Haul"
+        summary: "Bold, dark landing page for long-distance movers with a price range and a delivery window."
+        pages: single
+      - id: small-load
+        name: "Small Load"
+        summary: "Minimal landing page for small moves and moving help with an item checklist that picks the vehicle."
+        pages: single
+      - id: office-shift
+        name: "Office Shift"
+        summary: "Structured multi-page theme for office movers with a planner for the phases and move nights."
+        pages: multi
+      - id: safe-keep
+        name: "Safe Keep"
+        summary: "Warm landing page for moving and storage with a storage size finder and monthly prices."
+        pages: single
