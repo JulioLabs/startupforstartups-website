@@ -379,3 +379,28 @@ industries:
         name: "Safe Keep"
         summary: "Warm landing page for moving and storage with a storage size finder and monthly prices."
         pages: single
+  - id: auto-repair
+    label: "Auto repair and detailing"
+    showcase: /showcase/auto-repair/
+    demo: "Ironwood Auto & Detail"
+    themes:
+      - id: torque
+        name: "Torque"
+        summary: "Bold, industrial multi-page theme for repair shops with a repair estimator for price, time and drop-off."
+        pages: multi
+      - id: gloss-lab
+        name: "Gloss Lab"
+        summary: "Sleek, dark landing page for detailing studios with a detail package builder and care plans."
+        pages: single
+      - id: pit-stop
+        name: "Pit Stop"
+        summary: "Bright landing page for quick lube and tire shops with a next oil change calculator and a price board."
+        pages: single
+      - id: curbside
+        name: "Curbside"
+        summary: "Friendly landing page for mobile detailers with a ZIP code check for the travel fee and open days."
+        pages: single
+      - id: panel-and-paint
+        name: "Panel & Paint"
+        summary: "Calm multi-page theme for collision and body shops with a claim guide for the next steps."
+        pages: multi
