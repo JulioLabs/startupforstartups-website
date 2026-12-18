@@ -3,7 +3,7 @@
        group shows; the chips only filter, and the call to action shows only when all industries do. */ -}}
 {{- $repo := "https://github.com/JulioLabs/presencewave-themes" -}}
 {{- $preview := "https://juliolabs.github.io/presencewave-themes" -}}
-{{- $industries := site.Data.themes.industries -}}
+{{- $industries := hugo.Data.themes.industries -}}
 <div class="container">
 <div class="th-filters" role="group" aria-label="Filter themes by industry">
   <button type="button" class="th-chip is-active" data-filter="all" aria-pressed="true">All industries</button>
