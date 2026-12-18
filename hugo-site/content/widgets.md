@@ -430,6 +430,7 @@ Common questions about contact form widgets, survey embeds, and website integrat
 </div>
 </div>
 </section>
+
 <style>
 .widget-types {
 padding: 80px 0;

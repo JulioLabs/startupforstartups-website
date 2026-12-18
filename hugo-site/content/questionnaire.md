@@ -395,6 +395,7 @@ Common questions about building and managing online surveys and questionnaires
 </div>
 </div>
 </section>
+
 <style>
 .image-showcase {
 padding: 80px 0;

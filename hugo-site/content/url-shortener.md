@@ -314,6 +314,7 @@ Common questions about URL shortening, branded links, and Bitly alternatives
 </div>
 </div>
 </section>
+
 <style>
 .image-showcase {
 padding: 80px 0;

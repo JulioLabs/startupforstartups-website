@@ -405,6 +405,7 @@ Common questions about privacy-focused analytics and Google Analytics alternativ
 </div>
 </div>
 </section>
+
 <style>
 .analytics-types {
 padding: 80px 0;
