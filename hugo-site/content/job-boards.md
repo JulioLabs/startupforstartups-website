@@ -5,7 +5,7 @@ date: 2025-11-20
 draft: false
 layout: "feature"
 canonical: "https://presencewave.com/job-boards/"
-keywords: ["job board software", "career page builder", "company job board", "company careers page", "job posting site", "career portal", "job board creation", "employment website"]
+keywords: ["job board software", "job board management software", "manage job postings", "career page builder", "company job board", "company careers page", "job posting site", "career portal", "job board creation", "employment website"]
 image: /assets/images/jobboard-hero-modern.png
 aliases: ["/startup-job-board/"]
 ---
@@ -289,6 +289,28 @@ From setup to customization to attracting candidates - see the complete workflow
 </div>
 </section>
 
+<!-- Managing jobs -->
+<section class="sc-chapter">
+<div class="container">
+<div class="sc-split">
+<div class="sc-copy">
+<div class="rp-eyebrow">Job board management</div>
+<h2 class="rp-h2">Job board management software that keeps every opening up to date.</h2>
+<p>All your jobs are in one list, so you can see what's live, what's still a draft and what needs to come down.</p>
+<ul class="sc-list">
+<li><strong>Find any job fast:</strong> search the list, or show only published jobs or drafts</li>
+<li><strong>Publish when you're ready:</strong> prepare a job as a draft and put it live with one click</li>
+<li><strong>Take a filled role down:</strong> unpublish it and keep it as a draft for the next time you hire</li>
+<li><strong>Edit at any time:</strong> save a change and the live job page updates</li>
+<li><strong>Share the work:</strong> invite your whole team at no extra cost</li>
+<li><strong>Run more than one board:</strong> manage a board per brand or client from one account</li>
+</ul>
+</div>
+<div class="sc-frame"><img src="/assets/images/showcase/real-estate/12-dashboard-jobs.webp" alt="Managing jobs in the PresenceWave dashboard: a list of jobs with their status, type and department" loading="lazy" width="1120" height="812"></div>
+</div>
+</div>
+</section>
+
 <!-- Platform Section -->
 <section class="platform">
 <div class="container">
@@ -392,6 +414,10 @@ Common questions about job board creation, career pages, and recruitment softwar
 <p>Job board software lets you publish job openings on a website of your own, with a list candidates can filter and a page for each job. Some products also track applicants or run job marketplaces. PresenceWave does the first part well: a branded job board on your own domain.</p>
 </div>
 <div class="faq-item">
+<h3>What does job board management software do?</h3>
+<p>It's where you keep the jobs on your board up to date: write them, publish them, change them and take them down when they're filled. In PresenceWave you do that from one searchable list, with drafts, departments and as many team members as you need.</p>
+</div>
+<div class="faq-item">
 <h3>How do I create a company career page?</h3>
 <p>Choose a theme, add your logo, colors and company details, then add your jobs and publish them. It takes minutes and no technical skills. See <a href="/careers-page-software/">how to create a careers page</a> step by step.</p>
 </div>
@@ -422,7 +448,10 @@ Common questions about job board creation, career pages, and recruitment softwar
 </div>
 </div>
 </section>
+
 <style>
+a[href="/careers-page-software/"], a[href="/white-label-job-board/"] { color: #047857; text-decoration: underline; }
+p:not(.faq-item p) > a[href="/careers-page-software/"], p:not(.faq-item p) > a[href="/white-label-job-board/"] { color: #ffffff; }
 .image-showcase {
 padding: 80px 0;
 background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
