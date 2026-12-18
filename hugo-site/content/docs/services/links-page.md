@@ -16,6 +16,16 @@ Click **Create**, then **Links Page**. You set:
 - up to two buttons at the top: **Primary CTA** and **Secondary CTA**, each with text and an address;
 - a **Theme**: Basic, Split Screen, Aurora Gradient, Creator Grid, Minimal Mono or Bento Blocks. Some themes can show your picture as a circle.
 
+## Use your own background image
+
+Under **Background Image**, pick or upload one picture. It shows behind the page in every theme and on every screen size.
+
+- **Display:** **Fill the screen** crops the picture to fit and never stretches it. **Repeat as a pattern** suits small, seamless images.
+- **Focus point:** click the part of the picture to keep in view when a screen is too narrow or too wide for all of it.
+- **Tint over the image** and **Tint strength:** a layer in your theme's background color, dark or light, that keeps your text readable.
+
+Remove the picture to go back to the theme's background. The picture shows on the links page itself, not in a [links widget](/docs/widgets/blog-links-and-questionnaire-widgets/).
+
 ## Add links
 
 Click **Add Link** for each link. A link has a **Title**, an optional **Description**, its **URL**, an **Icon** and **Button Text**. Drag links, or use the arrows, to change their order.
