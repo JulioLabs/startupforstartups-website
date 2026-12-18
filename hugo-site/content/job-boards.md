@@ -1,11 +1,11 @@
 ---
 title: "Job Board Software for Branded Career Pages"
-description: "Run a branded job board on your own domain: post roles, collect applications, and let candidates filter and apply, styled in your colours and fonts."
+description: "Run a branded job board on your own domain: post roles, let candidates filter them and apply by email, styled in your colours and fonts."
 date: 2025-11-20
 draft: false
 layout: "feature"
 canonical: "https://presencewave.com/job-boards/"
-keywords: ["job board software", "career page builder", "company job board", "recruitment software", "hiring platform", "job posting site", "applicant tracking", "career portal", "job board creation", "employment website"]
+keywords: ["job board software", "job board management software", "manage job postings", "career page builder", "company job board", "company careers page", "job posting site", "career portal", "job board creation", "employment website"]
 image: /assets/images/jobboard-hero-modern.png
 aliases: ["/startup-job-board/"]
 ---
@@ -14,8 +14,8 @@ aliases: ["/startup-job-board/"]
 <section class="hr-hero" id="hr-hero">
 <div class="hr-hero-inner">
 <div class="hr-brand-badge">PresenceWave</div>
-<h1 class="hr-headline">Create Professional<br>Career Pages That Attract<br>Top Talent</h1>
-<p class="hr-subheadline">Custom job boards with advanced filtering, application management, and branded design. Professional recruitment software for companies and startups.</p>
+<h1 class="hr-headline">Job Board Software<br>for Branded<br>Career Pages</h1>
+<p class="hr-subheadline">Post your open roles on your own domain, in your own brand. Candidates filter by department, location and job type, and apply straight to your inbox.</p>
 <div class="hr-cta-group">
 <a href="https://app.presencewave.com" class="hr-cta-btn">
 <span><i class="fas fa-briefcase"></i> Start Hiring</span>
@@ -93,11 +93,11 @@ Complete job board platform with advanced features for modern hiring
 </div>
 <div class="feature-item">
 <i class="fas fa-check"></i>
-<span>Skills Search</span>
+<span>Skills on Every Job</span>
 </div>
 <div class="feature-item">
 <i class="fas fa-check"></i>
-<span>Real-Time Search</span>
+<span>Instant Search</span>
 </div>
 </div>
 </div>
@@ -289,6 +289,28 @@ From setup to customization to attracting candidates - see the complete workflow
 </div>
 </section>
 
+<!-- Managing jobs -->
+<section class="sc-chapter">
+<div class="container">
+<div class="sc-split">
+<div class="sc-copy">
+<div class="rp-eyebrow">Job board management</div>
+<h2 class="rp-h2">Job board management software that keeps every opening up to date.</h2>
+<p>All your jobs are in one list, so you can see what's live, what's still a draft and what needs to come down.</p>
+<ul class="sc-list">
+<li><strong>Find any job fast:</strong> search the list, or show only published jobs or drafts</li>
+<li><strong>Publish when you're ready:</strong> prepare a job as a draft and put it live with one click</li>
+<li><strong>Take a filled role down:</strong> unpublish it and keep it as a draft for the next time you hire</li>
+<li><strong>Edit at any time:</strong> save a change and the live job page updates</li>
+<li><strong>Share the work:</strong> invite your whole team at no extra cost</li>
+<li><strong>Run more than one board:</strong> manage a board per brand or client from one account</li>
+</ul>
+</div>
+<div class="sc-frame"><img src="/assets/images/showcase/real-estate/12-dashboard-jobs.webp" alt="Managing jobs in the PresenceWave dashboard: a list of jobs with their status, type and department" loading="lazy" width="1120" height="812"></div>
+</div>
+</div>
+</section>
+
 <!-- Platform Section -->
 <section class="platform">
 <div class="container">
@@ -331,8 +353,8 @@ Job boards designed for companies that want to attract top talent
 <i class="fas fa-search"></i>
 </div>
 <div class="feature-content">
-<h3>Smart Job Search</h3>
-<p>Real-time search and filtering by department, location, job type, and remote options. Skills-based search helps candidates find relevant positions.</p>
+<h3>Easy to Browse</h3>
+<p>Candidates search openings or filter them by department, location and job type, and see the skills and remote policy of each role.</p>
 </div>
 </div>
 <div class="platform-feature">
@@ -350,7 +372,7 @@ Job boards designed for companies that want to attract top talent
 </div>
 <div class="feature-content">
 <h3>Easy Management</h3>
-<p>Intuitive dashboard for managing job postings, organizing by departments, and tracking applications. Rich text editing for detailed job descriptions.</p>
+<p>One dashboard for all your job postings, organized by department, with drafts you publish when the role is approved. Rich text editing for detailed job descriptions.</p>
 </div>
 </div>
 </div>
@@ -362,7 +384,7 @@ Job boards designed for companies that want to attract top talent
 <div class="container">
 <div class="cta-content">
 <h2>Ready to Build Your Professional Career Page?</h2>
-<p>Join companies worldwide using our job board platform to attract and hire top talent with professional, branded career pages.</p>
+<p>Put your open roles on your own domain, in your own brand. See how it works as <a href="/careers-page-software/">careers page software</a> for one company, or as a <a href="/white-label-job-board/">white label job board</a> for several.</p>
 <div class="cta-actions">
 <a href="https://app.presencewave.com" class="btn btn-primary btn-lg">
 <i class="fas fa-briefcase"></i>
@@ -389,11 +411,15 @@ Common questions about job board creation, career pages, and recruitment softwar
 <div class="faq-grid">
 <div class="faq-item">
 <h3>What is job board software?</h3>
-<p>Job board software allows companies to create professional career pages and recruitment platforms where they can post jobs, manage applications, and streamline hiring processes. It's a complete solution for building branded recruitment websites with advanced filtering, application tracking, and candidate management features.</p>
+<p>Job board software lets you publish job openings on a website of your own, with a list candidates can filter and a page for each job. Some products also track applicants or run job marketplaces. PresenceWave does the first part well: a branded job board on your own domain.</p>
+</div>
+<div class="faq-item">
+<h3>What does job board management software do?</h3>
+<p>It's where you keep the jobs on your board up to date: write them, publish them, change them and take them down when they're filled. In PresenceWave you do that from one searchable list, with drafts, departments and as many team members as you need.</p>
 </div>
 <div class="faq-item">
 <h3>How do I create a company career page?</h3>
-<p>Creating a career page is simple with our job board software. Choose a professional template, customize branding with your company colors and logo, add job postings with detailed descriptions, and publish your career portal. The entire process takes just minutes with no technical skills required.</p>
+<p>Choose a theme, add your logo, colors and company details, then add your jobs and publish them. It takes minutes and no technical skills. See <a href="/careers-page-software/">how to create a careers page</a> step by step.</p>
 </div>
 <div class="faq-item">
 <h3>Can I customize the design of my job board?</h3>
@@ -401,28 +427,31 @@ Common questions about job board creation, career pages, and recruitment softwar
 </div>
 <div class="faq-item">
 <h3>How does application management work?</h3>
-<p>Our job board software includes built-in applicant tracking with resume collection, candidate filtering, application status updates, and automated email notifications. Manage all applications from a central dashboard, collaborate with hiring teams, and streamline your recruitment workflow.</p>
+<p>Each job has an Apply button that opens an email to the address you choose, with the job title in the subject, so applications arrive in your inbox. PresenceWave doesn't store resumes or track candidates.</p>
 </div>
 <div class="faq-item">
 <h3>Can candidates search and filter job openings?</h3>
-<p>Absolutely! Advanced filtering allows candidates to search by location, department, job type, experience level, and custom categories. Smart search functionality helps qualified candidates find relevant positions quickly, improving application quality and candidate experience.</p>
+<p>Yes. Candidates can search the list and filter by department, location and job type. You can switch each filter on or off.</p>
 </div>
 <div class="faq-item">
 <h3>Is the job board mobile-friendly?</h3>
-<p>Yes, all job boards are fully mobile responsive and optimized for mobile job seekers. With most job searches happening on mobile devices, your career page will provide an excellent experience on smartphones and tablets with easy application submission.</p>
+<p>Yes. The job board and every job page work on phones, tablets and desktops.</p>
 </div>
 <div class="faq-item">
 <h3>Can I integrate with existing HR tools?</h3>
-<p>Yes! Our job board software integrates with popular HR systems, ATS platforms, and recruitment tools through APIs and webhooks. Connect with your existing workflow, sync candidate data, and maintain your current hiring processes while enhancing them with our job board.</p>
+<p>There are no ready-made connections to HR systems or applicant tracking systems. If you use one, link to its application form from your job descriptions.</p>
 </div>
 <div class="faq-item">
 <h3>How do I promote my job postings?</h3>
-<p>Share job postings across social media, embed them on your website, or distribute to job aggregators. Each posting gets SEO-optimized URLs for search visibility, social sharing capabilities, and integration with LinkedIn, Indeed, and other job sites for maximum reach.</p>
+<p>Every job has its own address, so you can share it on LinkedIn and other social networks, in your newsletter or on a printed QR code. Jobs aren't sent to other job sites automatically.</p>
 </div>
 </div>
 </div>
 </section>
+
 <style>
+a[href="/careers-page-software/"], a[href="/white-label-job-board/"] { color: #047857; text-decoration: underline; }
+p:not(.faq-item p) > a[href="/careers-page-software/"], p:not(.faq-item p) > a[href="/white-label-job-board/"] { color: #ffffff; }
 .image-showcase {
 padding: 80px 0;
 background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
