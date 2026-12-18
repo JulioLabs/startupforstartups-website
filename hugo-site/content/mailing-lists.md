@@ -372,6 +372,7 @@ Common questions about our mailing list platform and email campaign tools
 </div>
 </div>
 </section>
+
 <style>
 .image-showcase {
 padding: 80px 0;
