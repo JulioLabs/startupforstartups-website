@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/auto-repair/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/auto-repair.webp" alt="Ironwood Auto & Detail website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Auto repair</span>
+<strong>Ironwood Auto &amp; Detail</strong>
+<span class="sh-text">Online service bookings, a winter check banner, a detail studio waitlist, an after-service survey and QR codes on windshield stickers and invoices.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/moving-companies/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/moving-companies.webp" alt="Lantern Hill Moving website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>

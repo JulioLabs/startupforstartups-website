@@ -1,11 +1,11 @@
 ---
-title: "75 Free Website Themes for Small Businesses | PresenceWave"
-description: "75 free, responsive website themes for moving companies, tutoring and learning centers, course creators and tutors, pet care businesses, photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Live previews, plain HTML, free to use."
+title: "80 Free Website Themes for Small Businesses | PresenceWave"
+description: "80 free, responsive website themes for auto repair shops and detailers, moving companies, tutoring and learning centers, course creators and tutors, pet care businesses, photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Live previews, plain HTML, free to use."
 date: 2026-11-25
 draft: false
 layout: "landing"
 canonical: "https://presencewave.com/themes/"
-keywords: ["free website themes", "free website templates for small business", "free moving company website template", "free movers website template", "free moving and storage website template", "free tutoring center website template", "free learning center website template", "free test prep website template", "free after-school program website template", "free online course website template", "free course creator website template", "free tutor website template", "free pet grooming website template", "free dog daycare website template", "free salon website template", "free dental website template", "free medical clinic website template", "free real estate agent website template", "free realtor website template", "free event planner website template", "free wedding planner website template", "free photographer website template", "free photography website template", "free restaurant website template", "free gym website template", "free cleaning business website template", "free lawn care website template", "free plumber website template", "free tour company website template", "html website templates"]
+keywords: ["free website themes", "free website templates for small business", "free auto repair website template", "free mechanic website template", "free car detailing website template", "free moving company website template", "free movers website template", "free moving and storage website template", "free tutoring center website template", "free learning center website template", "free test prep website template", "free after-school program website template", "free online course website template", "free course creator website template", "free tutor website template", "free pet grooming website template", "free dog daycare website template", "free salon website template", "free dental website template", "free medical clinic website template", "free real estate agent website template", "free realtor website template", "free event planner website template", "free wedding planner website template", "free photographer website template", "free photography website template", "free restaurant website template", "free gym website template", "free cleaning business website template", "free lawn care website template", "free plumber website template", "free tour company website template", "html website templates"]
 image: "/assets/images/og/themes.jpg"
 ---
 
@@ -13,8 +13,8 @@ image: "/assets/images/og/themes.jpg"
 <section class="sc-hero th-hero">
 <div class="container">
 <div class="rp-eyebrow">Free website themes</div>
-<h1 class="rp-h1">75 free website themes for small businesses.</h1>
-<p class="rp-lead">Moving companies, tutoring and learning centers, course creators and tutors, pet care businesses, photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Most come with something that turns a visitor into a customer, from a quote builder to a booking request. Try any of them live, then download it free.</p>
+<h1 class="rp-h1">80 free website themes for small businesses.</h1>
+<p class="rp-lead">Auto repair shops and detailers, moving companies, tutoring and learning centers, course creators and tutors, pet care businesses, photographers, event planners and wedding vendors, real estate agents, salons, dentists and clinics, restaurants, gyms, cleaners, lawn care, trades and tour companies. Most come with something that turns a visitor into a customer, from a quote builder to a booking request. Try any of them live, then download it free.</p>
 <div class="rp-hero-actions">
 <a href="#gallery" class="rp-btn rp-btn-primary">Browse the themes</a>
 <a href="/showcase/" class="rp-btn rp-btn-secondary">See them in action</a>
