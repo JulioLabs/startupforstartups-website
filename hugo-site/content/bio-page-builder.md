@@ -1,11 +1,11 @@
 ---
 title: "Bio Page Builder: A Personal Bio Page, No Domain Needed"
-description: "Build a personal bio page in minutes: your photo, a short bio, booking and email buttons and all your links, at a free yourname.presencewave.com address. No domain or code needed. Six themes and click analytics."
+description: "Build a personal bio page in minutes: your photo, bio, booking button and all your links, at a free yourname.presencewave.com address. No domain needed. Your own background image, six themes and click counts."
 date: 2026-12-09
 draft: false
 layout: "landing"
 canonical: "https://presencewave.com/bio-page-builder/"
-keywords: ["bio page builder", "personal bio page", "bio link page", "link in bio page builder", "free bio page", "bio page for creators", "personal landing page", "about me page builder", "bio page without domain", "link in bio for freelancers"]
+keywords: ["bio page", "bio page builder", "create a bio page", "personal bio page", "bio link page", "link in bio page builder", "free bio page", "bio page for creators", "personal landing page", "about me page builder", "bio page without domain", "link in bio for freelancers"]
 ---
 
 <!-- Hero -->
@@ -98,6 +98,7 @@ Put your photo, a short bio, a "book a call" button and every link that matters 
 <div class="rp-eyebrow">Six themes</div>
 <h2 class="rp-h2">Same content, a different look in one click.</h2>
 <p>Pick Basic, Split Screen, Aurora Gradient, Creator Grid, Minimal Mono or Bento Blocks, then change the colors and fonts with a live preview. Every example above uses the same editor: only the theme, the colors, the font and the links change.</p>
+<p>You can also put <a href="/bio-page-custom-background/">your own background image</a> behind any theme. One picture fits every screen size.</p>
 </div>
 </div>
 </section>
@@ -152,6 +153,14 @@ Put your photo, a short bio, a "book a call" button and every link that matters 
 <h2 class="section-title">Bio page questions</h2>
 </div>
 <div class="faq-grid">
+<div class="faq-item">
+<h3>What is a bio page?</h3>
+<p>A bio page is a single web page that says who you are and collects your most important links. People put its address in their Instagram, TikTok, X or LinkedIn profile, where there is room for only one or a few links.</p>
+</div>
+<div class="faq-item">
+<h3>Can I use my own background image?</h3>
+<p>Yes. Upload one picture and it fills the screen on phones and desktops, or repeats as a pattern. You choose which part stays in view and how strongly it's tinted, so your text stays readable.</p>
+</div>
 <div class="faq-item">
 <h3>Do I need my own domain for a bio page?</h3>
 <p>No. Every account gets a free address like yourname.presencewave.com, and your bio page lives at links.yourname.presencewave.com. You can move it to your own domain later if you buy one.</p>

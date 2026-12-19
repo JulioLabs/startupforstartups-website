@@ -239,6 +239,14 @@ From creation to customization to going live - see how easy it is
 <div class="image-slider" id="linksSlider">
 <div class="slide active">
 <div class="slide-image">
+<img src="/assets/images/bio-background/presencewave-links-page.webp" alt="Links page with a background image of green waves on navy behind the logo, buttons and links" width="1920" height="938">
+<div class="slide-overlay">
+<h3>Put Your Own Background Image Behind Your Links</h3>
+</div>
+</div>
+</div>
+<div class="slide">
+<div class="slide-image">
 <img src="/assets/images/create links.png" alt="Create and edit link pages with unlimited links">
 <div class="slide-overlay">
 <h3>Create & Edit Professional Link Pages in Minutes</h3>
@@ -279,6 +287,7 @@ From creation to customization to going live - see how easy it is
 <span class="dot" onclick="currentSlide(2)"></span>
 <span class="dot" onclick="currentSlide(3)"></span>
 <span class="dot" onclick="currentSlide(4)"></span>
+<span class="dot" onclick="currentSlide(5)"></span>
 </div>
 <button class="slider-btn next" onclick="changeSlide(1)">
 <i class="fas fa-chevron-right"></i>
@@ -421,6 +430,7 @@ Common questions about link-in-bio pages and bio link tools
 </div>
 </div>
 </section>
+
 <style>
 .image-showcase {
 padding: 80px 0;
