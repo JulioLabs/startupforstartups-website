@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/property-management/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/property-management.webp" alt="Juniper Key website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Property management</span>
+<strong>Juniper Key Property Management</strong>
+<span class="sh-text">Tour and repair requests, rent reviews for owners, a waitlist for a new building, a move-in survey and QR codes on "For rent" signs.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/auto-repair/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/auto-repair.webp" alt="Ironwood Auto & Detail website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>

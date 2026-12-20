@@ -404,3 +404,28 @@ industries:
         name: "Panel & Paint"
         summary: "Calm multi-page theme for collision and body shops with a claim guide for the next steps."
         pages: multi
+  - id: property-management
+    label: "Property management"
+    showcase: /showcase/property-management/
+    demo: "Juniper Key"
+    themes:
+      - id: doorstep
+        name: "Doorstep"
+        summary: "Warm, friendly multi-page theme for residential managers with a home finder that shows the cost to move in."
+        pages: multi
+      - id: net-rent
+        name: "Net Rent"
+        summary: "Numbers-first landing page for winning rental owners, with a statement of what a year leaves."
+        pages: single
+      - id: maple-court
+        name: "Maple Court"
+        summary: "Elegant landing page for an apartment building where visitors pick a lit window."
+        pages: single
+      - id: work-order
+        name: "Work Order"
+        summary: "Maintenance-first multi-page theme with a repair triage: how fast help comes and what to do now."
+        pages: multi
+      - id: common-area
+        name: "Common Area"
+        summary: "Calm landing page for HOA and condo managers with a guide to who takes care of what."
+        pages: single
