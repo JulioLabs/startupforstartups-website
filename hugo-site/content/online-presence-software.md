@@ -142,7 +142,7 @@ A website is only the start. PresenceWave adds the parts that bring people back:
 <div class="container">
 <div class="sc-copy">
 <div class="rp-eyebrow">See it on a real business</div>
-<h2 class="rp-h2">Eighteen industries, set up from start to finish.</h2>
+<h2 class="rp-h2">Nineteen industries, set up from start to finish.</h2>
 <p>Each showcase follows a made-up business, from its website to its forms, blog, newsletter and careers page, with a screenshot of every part.</p>
 <a href="/showcase/" class="rp-btn rp-btn-secondary">Browse the showcases</a>
 </div>

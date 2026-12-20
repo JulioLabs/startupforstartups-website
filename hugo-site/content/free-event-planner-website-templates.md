@@ -264,7 +264,7 @@ Five responsive templates for wedding planners, luxury and destination planners,
 
 <a href="https://app.presencewave.com" class="rp-btn rp-btn-primary">Set up my business</a>
 
-<div class="rp-small-note">30 days free. No credit card needed. <a href="/themes/">Browse all 80 free themes →</a></div>
+<div class="rp-small-note">30 days free. No credit card needed. <a href="/themes/">Browse all 85 free themes →</a></div>
 
 </div>
 </section>
