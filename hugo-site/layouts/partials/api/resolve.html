@@ -1,0 +1,7 @@
+{{/* Follows a $ref ("#/components/<kind>/<Name>") to its definition; returns the value unchanged otherwise. Context: dict "value" "spec". */}}
+{{ $v := .value }}
+{{ with and (reflect.IsMap $v) (index $v "$ref") }}
+  {{ $parts := split (strings.TrimPrefix "#/" (index $v "$ref")) "/" }}
+  {{ $v = index $.spec (index $parts 0) (index $parts 1) (index $parts 2) }}
+{{ end }}
+{{ return $v }}

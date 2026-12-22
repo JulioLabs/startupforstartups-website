@@ -1,0 +1,6 @@
+{{/* The schema of a success response's "data" field (responses are ApiResponse with data), or nil. Context: dict "schema" "spec". */}}
+{{ $found := false }}
+{{ range .schema.allOf }}
+  {{ with .properties }}{{ with .data }}{{ $found = . }}{{ end }}{{ end }}
+{{ end }}
+{{ return $found }}

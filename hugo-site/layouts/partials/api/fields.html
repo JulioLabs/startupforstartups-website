@@ -1,0 +1,32 @@
+{{/* Table rows for a schema's fields, nested objects as "parent.child" and array items as "list[].child".
+     Context: dict "schema" "spec" "prefix" "depth". */}}
+{{ $spec := .spec }}
+{{ $s := partial "api/resolve.html" (dict "value" .schema "spec" $spec) }}
+{{ if eq $s.type "array" }}{{ $s = partial "api/resolve.html" (dict "value" $s.items "spec" $spec) }}{{ end }}
+{{ $required := $s.required | default slice }}
+{{ range $name, $raw := $s.properties }}
+  {{ $field := partial "api/resolve.html" (dict "value" $raw "spec" $spec) }}
+  {{ $full := printf "%s%s" $.prefix $name }}
+  <tr>
+    <td><code>{{ $full }}</code></td>
+    <td>{{ partial "api/type.html" $raw }}{{ if $field.nullable }}, or null{{ end }}</td>
+    <td>{{ if in $required $name }}Yes{{ end }}</td>
+    <td>
+      {{ with $field.description }}{{ . | markdownify }}{{ end }}
+      {{ with $field.enum }}<span class="api-note">One of: {{ range $i, $e := . }}{{ if $i }}, {{ end }}<code>{{ $e }}</code>{{ end }}</span>{{ end }}
+      {{ with $field.default }}<span class="api-note">Default: <code>{{ . }}</code></span>{{ end }}
+      {{ if or $field.minLength $field.maxLength }}<span class="api-note">Length: {{ with $field.minLength }}{{ . }}{{ else }}0{{ end }}–{{ with $field.maxLength }}{{ lang.FormatNumber 0 . }}{{ end }}</span>{{ end }}
+    </td>
+  </tr>
+  {{ if lt $.depth 3 }}
+    {{ $child := $field }}
+    {{ $childPrefix := printf "%s." $full }}
+    {{ if eq $field.type "array" }}
+      {{ $child = partial "api/resolve.html" (dict "value" $field.items "spec" $spec) }}
+      {{ $childPrefix = printf "%s[]." $full }}
+    {{ end }}
+    {{ if and (reflect.IsMap $child) $child.properties }}
+      {{ partial "api/fields.html" (dict "schema" $child "spec" $spec "prefix" $childPrefix "depth" (add $.depth 1)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
