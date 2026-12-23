@@ -2665,6 +2665,22 @@ p {
     line-height: 1.6;
 }
 
+.sc-copy p a:not(.rp-btn) {
+    color: var(--accent-text);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(78, 154, 105, 0.45);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.sc-copy p a:not(.rp-btn):hover,
+.sc-copy p a:not(.rp-btn):focus-visible {
+    color: var(--accent-secondary);
+    text-decoration-color: currentColor;
+}
+
 .sc-copy code {
     font-size: 0.9em;
     background: var(--bg-tertiary);
