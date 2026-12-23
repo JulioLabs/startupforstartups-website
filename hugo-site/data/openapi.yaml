@@ -802,8 +802,9 @@ paths:
         - Emails
       summary: Create a saved email
       description: |
-        Creates a draft campaign email on the mailing list. The sender defaults to `noreply@` the list's domain and the
-        reply-to address to the sender. Send it to one subscriber with the send endpoint, or to the whole list with
+        Creates a draft campaign email on the mailing list. Like the dashboard, the sender and the reply-to address
+        default to the default sender of the email settings linked to the list's domain. Without one, the sender
+        defaults to `noreply@` the list's domain and the reply-to address to the sender. Send it to one subscriber with the send endpoint, or to the whole list with
         send-to-list. The subject and content may use `{{subscriber.name}}`, `{{subscriber.email}}` and your own
         `{{variables}}`, filled in when it's sent.
       operationId: createEmail
