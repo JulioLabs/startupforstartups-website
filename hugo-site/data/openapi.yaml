@@ -2,10 +2,11 @@ openapi: 3.0.3
 info:
   title: PresenceWave External API
   description: |
-    External API for programmatic access to mailing list subscriber management, URL shortener functionality, blog publishing, asset management, and reading widget submissions and questionnaire responses.
+    External API for programmatic access to your domains, mailing lists and their subscribers, URL shortener functionality, blog publishing, asset management, and reading widget submissions and questionnaire responses.
 
     ## Features
-    - **Mailing Lists**: Manage subscribers across your mailing lists
+    - **Domains**: List your domains and the services and widgets on each
+    - **Mailing Lists**: Create mailing lists, manage their subscribers, create saved emails and send them to one subscriber or the whole list, personalised with names and your own variables
     - **URL Shortener**: Create and manage branded short URLs with analytics
     - **Blog Posts**: Publish blog posts from Markdown content
     - **Assets**: Upload files and list or search the assets in your workspace
@@ -25,10 +26,12 @@ info:
     - `400`: the request is invalid (`VALIDATION_ERROR`, `INVALID_JSON` for a body that cannot be read,
       `INVALID_PARAMETER` for a path or query value of the wrong type, `MISSING_PARAMETER`).
     - `401`: the API token is missing or invalid (`MISSING_TOKEN`, `INVALID_TOKEN`).
-    - `404`: the mailing list, URL shortener, blog, widget or questionnaire does not exist or belongs to another account (the endpoint's
+    - `404`: the domain, mailing list, URL shortener, blog, widget or questionnaire does not exist or belongs to another account (the endpoint's
       usual code, such as `INVALID_URL_SHORTENER`), or the path is not an API endpoint (`NOT_FOUND`).
     - `405`: the endpoint does not accept that HTTP method (`METHOD_NOT_ALLOWED`).
-    - `409`: a conflict, such as a duplicate short code or subscriber.
+    - `409`: a conflict, such as a duplicate short code or subscriber, a mailing list address that is taken, or an email
+      recipient who is not subscribed.
+    - `502`: the email service failed to send an email (`SEND_FAILED`).
     - `415`: an uploaded file's type can't be worked out (`UNSUPPORTED_FILE_TYPE`).
 
     ## Paging
@@ -100,6 +103,117 @@ paths:
                     domainName: "example.com"
         '401':
           $ref: '#/components/responses/UnauthorizedError'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+
+    post:
+      tags:
+        - Mailing Lists
+      summary: Create a mailing list
+      description: |
+        Create a mailing list with its signup page and the default subscribe and unsubscribe confirmation
+        emails, sent from `noreply@` the domain (edit them in the dashboard).
+
+        - Without `path`, the list gets `subdomain` to itself, and the subdomain must be new.
+        - With `path`, the list goes on `subdomain` under that path, for example `news.example.com/updates`.
+          The subdomain is created if it's new, or shared if it already exists and has no service at its root.
+          `GET /external/v1/domains/{domainId}/subdomains` shows which subdomains can be shared.
+
+        The paths `subscribe`, `unsubscribe`, `confirmSubscription` and `embed` are reserved.
+      operationId: createMailingList
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateMailingListRequest'
+            examples:
+              sharedSubdomain:
+                summary: Under a path on a shared subdomain
+                value:
+                  name: "Product updates"
+                  domainId: "772278125226038143"
+                  subdomain: "news"
+                  path: "updates"
+              ownSubdomain:
+                summary: On a subdomain of its own
+                value:
+                  name: "Newsletter"
+                  description: "Monthly news"
+                  domainId: "772278125226038143"
+                  subdomain: "newsletter"
+                  confirmationRequired: true
+      responses:
+        '201':
+          description: Mailing list created
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/MailingListResponse'
+              example:
+                success: true
+                message: "Mailing list created"
+                data:
+                  id: "922705876644463841"
+                  name: "Product updates"
+                  description: null
+                  confirmationRequired: true
+                  trackingEnabled: true
+                  createdAt: "2026-12-21T10:30:00.79969"
+                  updatedAt: "2026-12-21T10:30:00.79969"
+                  subdomain: "news.example.com"
+                  domainName: "example.com"
+                  path: "updates"
+                  url: "https://news.example.com/updates"
+        '400':
+          $ref: '#/components/responses/BadRequestError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+        '404':
+          description: Not found - the domain does not exist or does not belong to the authenticated tenant
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Domain not found or access denied"
+        '409':
+          description: |
+            Conflict - the address is taken (`ADDRESS_UNAVAILABLE`): the subdomain exists and no path was given,
+            the path is already used on that subdomain, or the subdomain has a service at its root and can't be shared.
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "ADDRESS_UNAVAILABLE"
+                  message: "Path prefix 'updates' is already in use on news.example.com"
         '500':
           $ref: '#/components/responses/InternalServerError'
 
@@ -414,6 +528,121 @@ paths:
                   code: "INVALID_REQUEST"
                   message: "Mailing list not found or access denied"
 
+  /external/v1/mailinglists/{mailingListId}/subscribers/unsubscribe:
+    post:
+      tags:
+        - Subscribers
+      summary: Unsubscribe a subscriber
+      description: |
+        Marks a subscriber of this mailing list as `UNSUBSCRIBED`, identified by email address (case
+        doesn't matter) or by subscriber ID. Give one of the two, not both. The subscriber's record
+        and history are kept, the list's email sequences stop for them, and they get no email about it.
+
+        Safe to repeat: someone who is already unsubscribed is returned unchanged. Afterwards the API
+        can't add the address back (adding it returns 409 `SUBSCRIBER_UNSUBSCRIBED`); only the person can,
+        by signing up again through your sign-up form. To delete the record instead, use
+        `DELETE /external/v1/mailinglists/{mailingListId}/subscribers/{subscriberId}`.
+      operationId: unsubscribeSubscriber
+      parameters:
+        - name: mailingListId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the mailing list
+          example: "897349163470943223"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UnsubscribeRequest'
+            examples:
+              byEmail:
+                summary: By email address
+                value:
+                  email: "user@example.com"
+              byId:
+                summary: By subscriber ID
+                value:
+                  subscriberId: "897349256844538805"
+      responses:
+        '200':
+          description: Subscriber unsubscribed, or already was
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/SubscriberResponse'
+              example:
+                success: true
+                message: "Subscriber unsubscribed"
+                data:
+                  id: "897349256844538805"
+                  email: "user@example.com"
+                  name: "John Doe"
+                  status: "UNSUBSCRIBED"
+                  subscriptionDate: "2026-12-01T10:30:00"
+                  confirmedAt: "2026-12-01T10:30:00"
+                  mailingListId: "897349163470943223"
+                  mailingListName: "Newsletter"
+        '400':
+          description: Bad request - neither or both of `email` and `subscriberId` given, or an invalid value
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "VALIDATION_ERROR"
+                  message: "Give either email or subscriberId, not both"
+        '404':
+          description: Not found - the mailing list does not exist or does not belong to the authenticated tenant, or the subscriber is not on it
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              examples:
+                mailingListNotFound:
+                  summary: Mailing list not found or not owned by this tenant
+                  value:
+                    success: false
+                    error:
+                      code: "NOT_FOUND"
+                      message: "Mailing list not found or access denied"
+                subscriberNotFound:
+                  summary: Nobody with that address or ID on this list
+                  value:
+                    success: false
+                    error:
+                      code: "SUBSCRIBER_NOT_FOUND"
+                      message: "No subscriber with this email address on this mailing list"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+
   /external/v1/mailinglists/{mailingListId}/subscribers/{subscriberId}:
     delete:
       tags:
@@ -476,6 +705,598 @@ paths:
           $ref: '#/components/responses/UnauthorizedError'
         '500':
           $ref: '#/components/responses/InternalServerError'
+
+  /external/v1/mailinglists/{mailingListId}/emails:
+    get:
+      tags:
+        - Emails
+      summary: List a mailing list's saved emails
+      description: |
+        Lists the emails saved on a mailing list, newest first, without their content. Use an email's `id` to send it
+        to one subscriber. `usage` says what the email is for: `CAMPAIGN` (composed to send by hand), `SEQUENCE`
+        (a step of an email sequence), or a list's `SUBSCRIBE_CONFIRMATION` / `UNSUBSCRIBE_CONFIRMATION`, which only
+        the app sends.
+      operationId: getEmails
+      parameters:
+        - name: mailingListId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the mailing list
+          example: "897349163470943223"
+        - name: page
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 0
+            minimum: 0
+          description: Page number (0-based)
+        - name: size
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 20
+            minimum: 1
+            maximum: 100
+          description: Number of items per page (max 100)
+      responses:
+        '200':
+          description: A page of emails
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/PagedEmailResponse'
+              example:
+                success: true
+                data:
+                  content:
+                    - id: "897350001234567890"
+                      subject: "Welcome to the community"
+                      fromEmail: "hello@example.com"
+                      replyToEmail: "hello@example.com"
+                      status: "DRAFT"
+                      usage: "CAMPAIGN"
+                      sendDate: null
+                      sentToCount: null
+                      createdAt: "2024-01-15T10:30:00"
+                      updatedAt: "2024-01-15T10:30:00"
+                  page:
+                    size: "20"
+                    number: "0"
+                    totalElements: "1"
+                    totalPages: "1"
+        '404':
+          description: The mailing list does not exist or belongs to another account
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Mailing list not found or access denied"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+
+    post:
+      tags:
+        - Emails
+      summary: Create a saved email
+      description: |
+        Creates a draft campaign email on the mailing list. The sender defaults to `noreply@` the list's domain and the
+        reply-to address to the sender. Send it to one subscriber with the send endpoint, or to the whole list with
+        send-to-list. The subject and content may use `{{subscriber.name}}`, `{{subscriber.email}}` and your own
+        `{{variables}}`, filled in when it's sent.
+      operationId: createEmail
+      parameters:
+        - name: mailingListId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the mailing list
+          example: "897349163470943223"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateEmailRequest'
+            example:
+              subject: "Welcome to the community"
+              content: "<p>Thanks for joining! Here is what to expect.</p>"
+              fromEmail: "hello@example.com"
+      responses:
+        '201':
+          description: Email created
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/EmailResponse'
+              example:
+                success: true
+                message: "Email created"
+                data:
+                  id: "897350001234567890"
+                  subject: "Welcome to the community"
+                  fromEmail: "hello@example.com"
+                  replyToEmail: "hello@example.com"
+                  status: "DRAFT"
+                  usage: "CAMPAIGN"
+                  sendDate: null
+                  sentToCount: null
+                  createdAt: "2024-01-15T10:30:00"
+                  updatedAt: "2024-01-15T10:30:00"
+        '400':
+          $ref: '#/components/responses/BadRequestError'
+        '404':
+          description: The mailing list does not exist or belongs to another account
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Mailing list not found or access denied"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /external/v1/mailinglists/{mailingListId}/emails/{emailId}:
+    get:
+      tags:
+        - Emails
+      summary: Get a saved email
+      description: |
+        Returns one saved email of the mailing list with its HTML content and its counts: deliveries sent and failed
+        (over sends to the whole list, to single subscribers and from sequences) and opens (on lists with tracking on).
+      operationId: getEmail
+      parameters:
+        - name: mailingListId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the mailing list
+          example: "897349163470943223"
+        - name: emailId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the saved email
+          example: "897350001234567890"
+      responses:
+        '200':
+          description: The email
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/EmailDetailResponse'
+              example:
+                success: true
+                data:
+                  id: "897350001234567890"
+                  subject: "Your trial ends {{trial_end_date}}"
+                  fromEmail: "hello@example.com"
+                  replyToEmail: "hello@example.com"
+                  status: "DRAFT"
+                  usage: "CAMPAIGN"
+                  sendDate: null
+                  sentToCount: null
+                  createdAt: "2024-01-15T10:30:00"
+                  updatedAt: "2024-01-15T10:30:00"
+                  content: "<p>Hi {{subscriber.name}}, your trial ends {{trial_end_date}}.</p>"
+                  stats:
+                    sent: 12
+                    failed: 0
+                    totalOpens: 9
+                    uniqueOpens: 7
+        '404':
+          description: The mailing list or email does not exist, or belongs to another account
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Email not found in this mailing list"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /external/v1/mailinglists/{mailingListId}/emails/{emailId}/send:
+    post:
+      tags:
+        - Emails
+      summary: Send a saved email to one subscriber
+      description: |
+        Sends a saved email of the mailing list to one subscribed member of that list, right away. The email is
+        personalised with the subscriber's unsubscribe link and tracked (when the list has tracking on), exactly like
+        a send to the whole list. The email's own `status`, `sendDate` and `sentToCount` are not changed: they
+        describe sends to the whole list.
+
+        The recipient must be on the list with status `SUBSCRIBED` (the address is matched in any letter case).
+        People who are pending confirmation, unsubscribed, or unsubscribed from all of your emails are refused.
+        Confirmation emails can't be sent this way.
+
+        **Personalisation.** `{{subscriber.name}}` (empty when the subscriber has no name) and `{{subscriber.email}}`
+        are filled in for each recipient. Custom placeholders such as `{{trial_end_date}}` take their values from
+        `variables` in the request. Names start with a letter, then letters, digits or underscores, up to 50
+        characters. Every custom placeholder the subject or content uses needs a value, or nothing is sent and the
+        answer is 400 `MISSING_VARIABLES`. Values are HTML-escaped in the content and kept on one line in the subject.
+      operationId: sendEmailToSubscriber
+      parameters:
+        - name: mailingListId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the mailing list
+          example: "897349163470943223"
+        - name: emailId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the saved email, from the list's emails
+          example: "897350001234567890"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SendEmailRequest'
+            example:
+              email: "user@example.com"
+              variables:
+                trial_end_date: "5 January"
+                plan: "Pro"
+      responses:
+        '200':
+          description: Email sent
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/SentEmailResponse'
+              example:
+                success: true
+                message: "Email sent"
+                data:
+                  emailId: "897350001234567890"
+                  subscriberId: "897349256844538805"
+                  email: "user@example.com"
+                  sentAt: "2024-01-15T10:30:00"
+        '400':
+          description: An invalid recipient address (`VALIDATION_ERROR`), or a confirmation email (`EMAIL_NOT_SENDABLE`)
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              examples:
+                invalidEmail:
+                  summary: Invalid recipient
+                  value:
+                    success: false
+                    error:
+                      code: "VALIDATION_ERROR"
+                      message: "Invalid input: email: must be a well-formed email address"
+                confirmationEmail:
+                  summary: A confirmation email
+                  value:
+                    success: false
+                    error:
+                      code: "EMAIL_NOT_SENDABLE"
+                      message: "Confirmation emails are sent automatically and can't be sent by hand"
+                missingVariables:
+                  summary: A custom variable without a value
+                  value:
+                    success: false
+                    error:
+                      code: "MISSING_VARIABLES"
+                      message: "No value given for: trial_end_date"
+        '404':
+          description: The mailing list does not exist or belongs to another account, or the email is not one of the list's
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Email not found in this mailing list"
+        '409':
+          description: The recipient is not a subscribed member of the list (`NOT_SUBSCRIBED`), or email sending is not set up for the list's domain (`SENDING_NOT_CONFIGURED`)
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              examples:
+                notSubscribed:
+                  summary: Not a subscribed member
+                  value:
+                    success: false
+                    error:
+                      code: "NOT_SUBSCRIBED"
+                      message: "The recipient is not a subscribed member of this mailing list"
+                notConfigured:
+                  summary: Email sending not set up
+                  value:
+                    success: false
+                    error:
+                      code: "SENDING_NOT_CONFIGURED"
+                      message: "Email sending is not set up for this domain"
+        '502':
+          description: The email service failed to send; the failed attempt is recorded
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "SEND_FAILED"
+                  message: "The email could not be sent"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /external/v1/mailinglists/{mailingListId}/emails/{emailId}/send-to-list:
+    post:
+      tags:
+        - Emails
+      summary: Send a saved email to the whole list
+      description: |
+        Sends a saved email to every member of its mailing list with status `SUBSCRIBED`, right away, and marks the
+        email `SENT` with its send date and count. Members who unsubscribed from all of your emails are skipped. Each
+        delivery is recorded and tracked like a send from the dashboard.
+
+        An email is sent to the list once: a second call is refused with 409 `ALREADY_SENT`. The call returns when
+        every delivery has been handed to the email service, so it takes longer for big lists. If it times out, read
+        the email before trying again: once its `status` is `SENT`, the send went through. Confirmation emails can't
+        be sent this way.
+
+        **Personalisation.** `{{subscriber.name}}` (empty when the subscriber has no name) and `{{subscriber.email}}`
+        are filled in for each recipient. Custom placeholders such as `{{trial_end_date}}` take their values from
+        `variables` in the request. Names start with a letter, then letters, digits or underscores, up to 50
+        characters. Every custom placeholder the subject or content uses needs a value, or nothing is sent and the
+        answer is 400 `MISSING_VARIABLES`. Values are HTML-escaped in the content and kept on one line in the subject.
+        The custom variables have the same values for everyone on the list.
+      operationId: sendEmailToList
+      parameters:
+        - name: mailingListId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the mailing list
+          example: "897349163470943223"
+        - name: emailId
+          in: path
+          required: true
+          schema:
+            type: string
+          description: ID of the saved email
+          example: "897350001234567890"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SendToListRequest'
+            example:
+              variables:
+                launch_date: "12 February"
+      responses:
+        '200':
+          description: Email sent to the list
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/ListSendResponse'
+              example:
+                success: true
+                message: "Email sent to the list"
+                data:
+                  emailId: "897350001234567890"
+                  status: "SENT"
+                  sent: 42
+                  failed: 0
+                  skipped: 1
+        '400':
+          description: Invalid variables, a custom variable without a value, or a confirmation email
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              examples:
+                missingVariables:
+                  summary: A custom variable without a value
+                  value:
+                    success: false
+                    error:
+                      code: "MISSING_VARIABLES"
+                      message: "No value given for: launch_date"
+                notSendable:
+                  summary: A confirmation email
+                  value:
+                    success: false
+                    error:
+                      code: "EMAIL_NOT_SENDABLE"
+                      message: "Confirmation emails are sent automatically and can't be sent by hand"
+        '404':
+          description: The mailing list or email does not exist, or belongs to another account
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Email not found in this mailing list"
+        '409':
+          description: Already sent to the list, nobody to send to, or email sending isn't set up for the domain
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              examples:
+                alreadySent:
+                  summary: Already sent to the list
+                  value:
+                    success: false
+                    error:
+                      code: "ALREADY_SENT"
+                      message: "This email was already sent to the list"
+                noSubscribers:
+                  summary: No subscribed members
+                  value:
+                    success: false
+                    error:
+                      code: "NO_SUBSCRIBERS"
+                      message: "The mailing list has no subscribed members to send to"
+                notConfigured:
+                  summary: Email sending not set up
+                  value:
+                    success: false
+                    error:
+                      code: "SENDING_NOT_CONFIGURED"
+                      message: "Email sending is not set up for this domain"
+        '502':
+          description: The email service failed every delivery; the email is marked FAILED and can be sent again
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "SEND_FAILED"
+                  message: "The email service failed all 42 deliveries; the email is marked FAILED"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
 
   /external/v1/urlshorteners:
     get:
@@ -1357,6 +2178,197 @@ paths:
           $ref: '#/components/responses/InternalServerError'
 
 
+  /external/v1/domains:
+    get:
+      tags:
+        - Domains
+      summary: List domains
+      description: List the domains of your account, oldest first. Use a domain's `id` to read what's on it or to create a mailing list there.
+      operationId: getDomains
+      responses:
+        '200':
+          description: The domains
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/DomainResponse'
+              example:
+                success: true
+                data:
+                  - id: "772278125226038143"
+                    hostname: "example.com"
+                    verified: true
+                    live: true
+                    appSubdomain: false
+                    createdAt: "2025-11-01T01:57:33.308306"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /external/v1/domains/{domainId}/services:
+    get:
+      tags:
+        - Domains
+      summary: Get a domain's services and widgets
+      description: |
+        What the domain's dashboard shows: its services (blogs, job boards, launch pages, links pages, mailing
+        lists, questionnaires and URL shorteners) with their public address, and its widgets. Services are sorted
+        by type and name, widgets by name.
+      operationId: getDomainServices
+      parameters:
+        - name: domainId
+          in: path
+          required: true
+          description: ID of the domain
+          schema:
+            type: string
+          example: "772278125226038143"
+      responses:
+        '200':
+          description: The domain, its services and its widgets
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/DomainContentsResponse'
+              example:
+                success: true
+                data:
+                  domain:
+                    id: "772278125226038143"
+                    hostname: "example.com"
+                    verified: true
+                    live: true
+                    appSubdomain: false
+                    createdAt: "2025-11-01T01:57:33.308306"
+                  services:
+                    - id: "782856578086843207"
+                      name: "The Blog"
+                      type: "BLOG"
+                      hostname: "blog.example.com"
+                      path: null
+                      url: "https://blog.example.com"
+                      live: true
+                      updatedAt: "2026-10-22T09:12:00.12"
+                    - id: "922705876644463841"
+                      name: "Product updates"
+                      type: "MAILINGLIST"
+                      hostname: "news.example.com"
+                      path: "updates"
+                      url: "https://news.example.com/updates"
+                      live: true
+                      updatedAt: "2026-12-21T10:30:00.79969"
+                  widgets:
+                    - id: "868667549630415862"
+                      name: "Contact us"
+                      type: "CONTACT_FORM"
+                      updatedAt: "2026-10-22T09:15:00.5"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+        '404':
+          description: Not found - the domain does not exist or does not belong to the authenticated tenant
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Domain not found or access denied"
+
+  /external/v1/domains/{domainId}/subdomains:
+    get:
+      tags:
+        - Domains
+      summary: List a domain's subdomains
+      description: |
+        The domain's subdomains, the services on each, and whether another service can share the subdomain.
+        A subdomain is `shareable` when no service is at its root; create a mailing list there by passing its
+        `subdomain` and a `path` to `POST /external/v1/mailinglists`.
+      operationId: getDomainSubdomains
+      parameters:
+        - name: domainId
+          in: path
+          required: true
+          description: ID of the domain
+          schema:
+            type: string
+          example: "772278125226038143"
+      responses:
+        '200':
+          description: The subdomains, by hostname
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/SubdomainResponse'
+              example:
+                success: true
+                data:
+                  - subdomain: "blog"
+                    hostname: "blog.example.com"
+                    shareable: false
+                    services:
+                      - id: "782856578086843207"
+                        type: "BLOG"
+                        path: null
+                  - subdomain: "news"
+                    hostname: "news.example.com"
+                    shareable: true
+                    services:
+                      - id: "922705876644463841"
+                        type: "MAILINGLIST"
+                        path: "updates"
+                      - id: "901040009012345678"
+                        type: "QUESTIONNAIRE"
+                        path: "feedback"
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+        '404':
+          description: Not found - the domain does not exist or does not belong to the authenticated tenant
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      success:
+                        type: boolean
+                        example: false
+                      error:
+                        $ref: '#/components/schemas/ApiError'
+              example:
+                success: false
+                error:
+                  code: "NOT_FOUND"
+                  message: "Domain not found or access denied"
+
 components:
   securitySchemes:
     ApiKeyAuth:
@@ -1413,6 +2425,21 @@ components:
           example: "John Doe"
       required:
         - email
+
+    UnsubscribeRequest:
+      type: object
+      description: Who to unsubscribe. Give either `email` or `subscriberId`, not both.
+      properties:
+        email:
+          type: string
+          format: email
+          maxLength: 255
+          description: Email address of the subscriber (case doesn't matter)
+          example: "user@example.com"
+        subscriberId:
+          type: string
+          description: ID of the subscriber
+          example: "897349256844538805"
 
     SubscriberResponse:
       type: object
@@ -1520,6 +2547,157 @@ components:
         domainName:
           type: string
           description: Domain the mailing list belongs to
+        path:
+          type: string
+          nullable: true
+          description: The list's path on a shared subdomain; null when it has the subdomain to itself
+        url:
+          type: string
+          description: Public address of the list's signup page
+
+    CreateMailingListRequest:
+      type: object
+      required:
+        - name
+        - domainId
+        - subdomain
+      properties:
+        name:
+          type: string
+          maxLength: 255
+          description: Name of the mailing list
+        description:
+          type: string
+          maxLength: 255
+          description: Description of the mailing list
+        domainId:
+          type: string
+          description: ID of the domain, from `GET /external/v1/domains`
+        subdomain:
+          type: string
+          maxLength: 63
+          pattern: '^[a-z0-9]([a-z0-9-]*[a-z0-9])?$'
+          description: |
+            Subdomain label, for example `news` for `news.example.com`. Without `path` it must be a new subdomain;
+            with `path` it can also be an existing, shareable one.
+        path:
+          type: string
+          minLength: 2
+          maxLength: 63
+          pattern: '^[a-z0-9]([a-z0-9-]*[a-z0-9])?$'
+          description: |
+            Path on a shared subdomain, for example `updates` for `news.example.com/updates`. Leave it out to give
+            the list a subdomain of its own.
+        confirmationRequired:
+          type: boolean
+          default: true
+          description: People who sign up through the public form must confirm by email (double opt-in)
+        trackingEnabled:
+          type: boolean
+          default: true
+          description: Track email opens and clicks
+
+    DomainResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Domain ID (sent as a string)
+        hostname:
+          type: string
+          description: The domain, for example `example.com`
+        verified:
+          type: boolean
+          description: Ownership of the domain is verified
+        live:
+          type: boolean
+          description: Visitors can open its services (verified, and not switched off by billing)
+        appSubdomain:
+          type: boolean
+          description: The free address on the PresenceWave domain rather than your own domain
+        createdAt:
+          type: string
+          format: date-time
+          description: When the domain was added
+
+    DomainContentsResponse:
+      type: object
+      properties:
+        domain:
+          $ref: '#/components/schemas/DomainResponse'
+        services:
+          type: array
+          items:
+            type: object
+            properties:
+              id:
+                type: string
+                description: Service ID; the same ID the service's own endpoints take, such as a mailing list ID
+              name:
+                type: string
+              type:
+                type: string
+                enum: [BLOG, JOBS, LAUNCHPAGE, LINKS, MAILINGLIST, QUESTIONNAIRE, URL_SHORTENER]
+              hostname:
+                type: string
+                description: Full hostname the service is on
+              path:
+                type: string
+                nullable: true
+                description: The service's path on a shared subdomain; null when it has the subdomain to itself
+              url:
+                type: string
+                description: Public address of the service
+              live:
+                type: boolean
+                description: Visitors can open it now. Always false for URL shorteners, which have no page of their own
+              updatedAt:
+                type: string
+                format: date-time
+        widgets:
+          type: array
+          items:
+            type: object
+            properties:
+              id:
+                type: string
+                description: Widget ID, as used by `GET /external/v1/widgets/{widgetId}/submissions`
+              name:
+                type: string
+              type:
+                type: string
+                description: Widget type
+                example: CONTACT_FORM
+              updatedAt:
+                type: string
+                format: date-time
+
+    SubdomainResponse:
+      type: object
+      properties:
+        subdomain:
+          type: string
+          description: The label before the domain, for example `news`
+        hostname:
+          type: string
+          description: Full hostname, for example `news.example.com`
+        shareable:
+          type: boolean
+          description: No service is at the subdomain's root, so a mailing list can be added under a path
+        services:
+          type: array
+          items:
+            type: object
+            properties:
+              id:
+                type: string
+              type:
+                type: string
+                enum: [BLOG, JOBS, LAUNCHPAGE, LINKS, MAILINGLIST, QUESTIONNAIRE, URL_SHORTENER]
+              path:
+                type: string
+                nullable: true
+                description: Null when the service is at the subdomain's root
 
     PagedSubscriberResponse:
       type: object
@@ -1549,6 +2727,214 @@ components:
               type: string
               description: Total number of pages
               example: "3"
+
+    EmailResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Email ID
+          example: "897350001234567890"
+        subject:
+          type: string
+          example: "Welcome to the community"
+        fromEmail:
+          type: string
+          example: "hello@example.com"
+        replyToEmail:
+          type: string
+          example: "hello@example.com"
+        status:
+          type: string
+          enum: [DRAFT, SENT, TEST, FAILED]
+          description: Status of sends to the whole list; a send to one subscriber doesn't change it
+        usage:
+          type: string
+          enum: [CAMPAIGN, SEQUENCE, SUBSCRIBE_CONFIRMATION, UNSUBSCRIBE_CONFIRMATION]
+          description: What the email is for; confirmation emails can't be sent by hand
+        sendDate:
+          type: string
+          format: date-time
+          nullable: true
+          description: When it was last sent to the whole list
+        sentToCount:
+          type: integer
+          nullable: true
+          description: How many subscribers the last send to the whole list reached
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+
+    PagedEmailResponse:
+      type: object
+      properties:
+        content:
+          type: array
+          items:
+            $ref: '#/components/schemas/EmailResponse'
+          description: Emails on the current page
+        page:
+          type: object
+          description: Pagination information (numbers are sent as strings)
+          properties:
+            size:
+              type: string
+              example: "20"
+            number:
+              type: string
+              example: "0"
+            totalElements:
+              type: string
+              example: "4"
+            totalPages:
+              type: string
+              example: "1"
+
+    CreateEmailRequest:
+      type: object
+      required:
+        - subject
+        - content
+      properties:
+        subject:
+          type: string
+          minLength: 3
+          maxLength: 255
+          example: "Welcome to the community"
+        content:
+          type: string
+          maxLength: 1000000
+          description: The HTML body
+          example: "<p>Thanks for joining! Here is what to expect.</p>"
+        fromEmail:
+          type: string
+          format: email
+          maxLength: 255
+          description: Sender address; defaults to noreply@ the list's domain
+          example: "hello@example.com"
+        replyToEmail:
+          type: string
+          format: email
+          maxLength: 255
+          description: Reply-to address; defaults to the sender address
+          example: "hello@example.com"
+
+    SendEmailRequest:
+      type: object
+      required:
+        - email
+      properties:
+        email:
+          type: string
+          format: email
+          maxLength: 255
+          description: Address of a subscribed member of the email's mailing list
+          example: "user@example.com"
+        variables:
+          $ref: '#/components/schemas/EmailVariables'
+
+    EmailVariables:
+      type: object
+      description: |
+        Values for the custom `{{placeholders}}` in the email's subject and content, by name. Names start with a
+        letter, then letters, digits or underscores, up to 50 characters; at most 50 entries, each value up to 1,000
+        characters.
+      maxProperties: 50
+      additionalProperties:
+        type: string
+        maxLength: 1000
+      example:
+        trial_end_date: "5 January"
+        plan: "Pro"
+
+    SendToListRequest:
+      type: object
+      description: Optional. Values for the email's custom placeholders, the same for every member.
+      properties:
+        variables:
+          $ref: '#/components/schemas/EmailVariables'
+
+    ListSendResponse:
+      type: object
+      properties:
+        emailId:
+          type: string
+          example: "897350001234567890"
+        status:
+          type: string
+          enum: [SENT]
+          description: The email's status after the send
+        sent:
+          type: integer
+          description: Members it was sent to
+          example: 42
+        failed:
+          type: integer
+          description: Members the email service failed to send to
+          example: 0
+        skipped:
+          type: integer
+          description: Subscribed members left out because they unsubscribed from all of your emails
+          example: 1
+
+    EmailStats:
+      type: object
+      description: Counts over sends to the list, to single subscribers and from sequences
+      properties:
+        sent:
+          type: integer
+          format: int64
+          description: Deliveries the email service accepted
+          example: 43
+        failed:
+          type: integer
+          format: int64
+          description: Deliveries that failed
+          example: 0
+        totalOpens:
+          type: integer
+          format: int64
+          description: Opens, counting repeat opens (only on lists with tracking on)
+          example: 30
+        uniqueOpens:
+          type: integer
+          format: int64
+          description: Subscribers who opened it at least once
+          example: 21
+
+    EmailDetailResponse:
+      description: A saved email with its content and counts
+      allOf:
+        - $ref: '#/components/schemas/EmailResponse'
+        - type: object
+          properties:
+            content:
+              type: string
+              description: The email's HTML content, with its placeholders
+              example: "<p>Hi {{subscriber.name}}, your trial ends {{trial_end_date}}.</p>"
+            stats:
+              $ref: '#/components/schemas/EmailStats'
+
+    SentEmailResponse:
+      type: object
+      properties:
+        emailId:
+          type: string
+          example: "897350001234567890"
+        subscriberId:
+          type: string
+          example: "897349256844538805"
+        email:
+          type: string
+          description: The subscriber's address as stored on the list
+          example: "user@example.com"
+        sentAt:
+          type: string
+          format: date-time
+          example: "2024-01-15T10:30:00"
 
     CreateShortUrlRequest:
       type: object

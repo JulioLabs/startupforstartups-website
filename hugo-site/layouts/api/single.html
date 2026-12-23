@@ -96,7 +96,7 @@
         </table>
         {{ end }}
         {{ end }}
-        {{ with $media.example }}<pre><code>{{ jsonify (dict "indent" "  ") . }}</code></pre>{{ end }}
+        {{ with $media.example }}<pre><code>{{ jsonify (dict "indent" "  " "noHTMLEscape" true) . | htmlEscape | safeHTML }}</code></pre>{{ end }}
         {{ end }}
         {{ end }}
 
@@ -118,10 +118,10 @@
             {{ end }}
             {{ end }}
             {{ end }}
-            {{ with $media.example }}<pre><code>{{ jsonify (dict "indent" "  ") . }}</code></pre>{{ end }}
+            {{ with $media.example }}<pre><code>{{ jsonify (dict "indent" "  " "noHTMLEscape" true) . | htmlEscape | safeHTML }}</code></pre>{{ end }}
             {{ range $media.examples }}
             <p class="api-example-title">{{ .summary }}</p>
-            <pre><code>{{ jsonify (dict "indent" "  ") .value }}</code></pre>
+            <pre><code>{{ jsonify (dict "indent" "  " "noHTMLEscape" true) .value | htmlEscape | safeHTML }}</code></pre>
             {{ end }}
           </details>
           {{ end }}
