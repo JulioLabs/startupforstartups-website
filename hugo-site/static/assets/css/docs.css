@@ -80,3 +80,33 @@
   .docs-content { padding: 24px 16px 48px; }
   .docs-content h1 { font-size: 1.8rem; }
 }
+
+/* /api: the API reference (layouts/api/single.html), on top of the docs layout */
+.api-base { background: var(--docs-soft); border: 1px solid var(--docs-line); border-radius: 8px; padding: 10px 14px; }
+.api-op { padding-top: 8px; margin-bottom: 40px; scroll-margin-top: 16px; }
+.api-op h4 { font-size: 1rem; margin: 1.4em 0 .4em; color: var(--docs-ink); }
+.api-endpoint { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.api-endpoint code { font-size: .95em; word-break: break-all; }
+.api-method, .api-status { display: inline-block; min-width: 56px; text-align: center; border-radius: 6px; padding: 2px 8px; font-size: 13px; font-weight: 700; letter-spacing: .03em; }
+.api-method-get { background: var(--docs-brand-soft); color: var(--docs-brand-dark); }
+.api-method-post { background: #e6effc; color: #1f5fbf; }
+.api-method-put, .api-method-patch { background: #fdf3e1; color: #9a5b00; }
+.api-method-delete { background: #fdeaea; color: #b42318; }
+.api-media { font-weight: 400; font-size: 14px; color: var(--docs-muted); }
+.api-note { display: block; color: var(--docs-muted); font-size: 15px; }
+.api-content td p { margin: 0; }
+.api-response { border: 1px solid var(--docs-line); border-radius: 8px; margin: 0 0 10px; padding: 0 14px; min-width: 0; max-width: 100%; overflow: hidden; }
+.api-response table, .api-response pre { max-width: 100%; }
+.api-response summary { cursor: pointer; padding: 10px 0; display: flex; align-items: baseline; gap: 10px; }
+.api-response summary p { display: inline; margin: 0; }
+.api-response[open] summary { border-bottom: 1px solid var(--docs-line); margin-bottom: 10px; }
+.api-response pre { font-size: 14px; }
+.api-status-2 { background: var(--docs-brand-soft); color: var(--docs-brand-dark); }
+.api-status-4 { background: #fdf3e1; color: #9a5b00; }
+.api-status-5 { background: #fdeaea; color: #b42318; }
+.api-example-title { font-weight: 600; margin: 12px 0 4px; }
+@media (max-width: 860px) {
+  .api-response summary { min-height: 44px; align-items: center; }
+}
+.api-content :not(pre) > code { overflow-wrap: anywhere; }
+.api-content td code { overflow-wrap: normal; white-space: nowrap; }

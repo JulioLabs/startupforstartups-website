@@ -1,0 +1,13 @@
+{{/* Short type label of a schema: string, integer, Domain, array of Subscriber, ... Context: a schema. */}}
+{{ $s := . }}
+{{ $label := "object" }}
+{{ with index $s "$ref" }}{{ $label = path.Base . }}
+{{ else }}
+  {{ if eq $s.type "array" }}
+    {{ $items := $s.items | default dict }}
+    {{ $label = printf "array of %s" (partial "api/type.html" $items) }}
+  {{ else if $s.type }}
+    {{ $label = $s.type }}{{ with $s.format }}{{ $label = printf "%s (%s)" $label . }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ return $label }}

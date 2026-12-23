@@ -1,0 +1,155 @@
+{{ define "title" }}<title>{{ .Title }} | PresenceWave Docs</title>{{ end }}
+{{ define "meta" }}{{ partial "docs/meta.html" . }}{{ end }}
+{{ define "main" }}
+{{/* Built from data/openapi.yaml, a copy of the app's src/main/resources/openapi/external-api.yaml that the app
+     repo's "Sync API spec to website" workflow commits here whenever the spec changes on main. */}}
+{{ $spec := hugo.Data.openapi }}
+{{ $methods := slice "get" "post" "put" "patch" "delete" }}
+
+{{/* Endpoint groups in the page's order, each with its operations sorted by path and method */}}
+{{ $ops := slice }}
+{{ range $path, $item := $spec.paths }}
+  {{ range $i, $m := $methods }}
+    {{ with index $item $m }}
+      {{ $ops = $ops | append (dict "path" $path "method" $m "sort" (printf "%s %d" $path $i) "op" . "tag" (index (.tags | default (slice "Other")) 0)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $groups := slice }}
+{{ range .Params.groups }}{{ if where $ops "tag" . }}{{ $groups = $groups | append . }}{{ end }}{{ end }}
+{{ range $ops }}{{ if not (in $groups .tag) }}{{ $groups = $groups | append .tag }}{{ end }}{{ end }}
+
+<main class="docs">
+  <button id="docs-menu-toggle" class="docs-menu-toggle" aria-expanded="false" aria-controls="docs-sidebar">API menu</button>
+  <div class="docs-layout">
+    <aside id="docs-sidebar" class="docs-sidebar">
+      <nav aria-label="API reference">
+        <a href="{{ (site.GetPage "/docs").RelPermalink }}" class="docs-nav-home">Docs home</a>
+        <div class="docs-nav-section">
+          <a href="#overview" class="docs-nav-title">Overview</a>
+        </div>
+        {{ range $groups }}
+        {{ $tag := . }}
+        <div class="docs-nav-section">
+          <a href="#{{ anchorize $tag }}" class="docs-nav-title">{{ $tag }}</a>
+          <ul>
+            {{ range sort (where $ops "tag" $tag) "sort" }}
+            <li><a href="#{{ .op.operationId }}">{{ .op.summary }}</a></li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </nav>
+    </aside>
+
+    <article class="docs-content api-content">
+      <p class="docs-crumb"><a href="{{ (site.GetPage "/docs").RelPermalink }}">PresenceWave Docs</a></p>
+      <h1>{{ .Title }}</h1>
+      <p class="docs-lead">{{ .Description }}</p>
+
+      <section id="overview" class="api-overview">
+        <p class="api-base"><strong>Base URL</strong> <code>{{ (index $spec.servers 0).url }}</code></p>
+        {{ $spec.info.description | markdownify }}
+      </section>
+
+      {{ range $groups }}
+      {{ $tag := . }}
+      <h2 id="{{ anchorize $tag }}">{{ $tag }}</h2>
+      {{ range sort (where $ops "tag" $tag) "sort" }}
+      {{ $op := .op }}
+      <section class="api-op" id="{{ $op.operationId }}">
+        <h3>{{ $op.summary }}</h3>
+        <p class="api-endpoint"><span class="api-method api-method-{{ .method }}">{{ upper .method }}</span> <code>{{ .path }}</code></p>
+        {{ with $op.description }}{{ . | markdownify }}{{ end }}
+
+        {{ with $op.parameters }}
+        <h4>Parameters</h4>
+        <table>
+          <thead><tr><th>Name</th><th>In</th><th>Type</th><th>Required</th><th>Description</th></tr></thead>
+          <tbody>
+            {{ range . }}
+            {{ $p := partial "api/resolve.html" (dict "value" . "spec" $spec) }}
+            <tr>
+              <td><code>{{ $p.name }}</code></td>
+              <td>{{ $p.in }}</td>
+              <td>{{ partial "api/type.html" ($p.schema | default dict) }}</td>
+              <td>{{ if $p.required }}Yes{{ end }}</td>
+              <td>
+                {{ with $p.description }}{{ . | markdownify }}{{ end }}
+                {{ with $p.schema }}{{ with .enum }}<span class="api-note">One of: {{ range $i, $e := . }}{{ if $i }}, {{ end }}<code>{{ $e }}</code>{{ end }}</span>{{ end }}{{ with .default }}<span class="api-note">Default: <code>{{ . }}</code></span>{{ end }}{{ end }}
+              </td>
+            </tr>
+            {{ end }}
+          </tbody>
+        </table>
+        {{ end }}
+
+        {{ with $op.requestBody }}
+        {{ range $type, $media := .content }}
+        <h4>Request body <span class="api-media">{{ $type }}</span></h4>
+        {{ with $media.schema }}
+        {{ $rows := partial "api/fields.html" (dict "schema" . "spec" $spec "prefix" "" "depth" 1) }}
+        {{ if trim $rows " \n" }}
+        <table>
+          <thead><tr><th>Field</th><th>Type</th><th>Required</th><th>Description</th></tr></thead>
+          <tbody>{{ $rows | safeHTML }}</tbody>
+        </table>
+        {{ end }}
+        {{ end }}
+        {{ with $media.example }}<pre><code>{{ jsonify (dict "indent" "  " "noHTMLEscape" true) . | htmlEscape | safeHTML }}</code></pre>{{ end }}
+        {{ end }}
+        {{ end }}
+
+        <h4>Responses</h4>
+        <div class="api-responses">
+          {{ range $code, $raw := $op.responses }}
+          {{ $r := partial "api/resolve.html" (dict "value" $raw "spec" $spec) }}
+          {{ $media := index ($r.content | default dict) "application/json" | default dict }}
+          <details class="api-response"{{ if hasPrefix $code "2" }} open{{ end }}>
+            <summary><span class="api-status api-status-{{ substr $code 0 1 }}">{{ $code }}</span> {{ $r.description | markdownify }}</summary>
+            {{ if hasPrefix $code "2" }}
+            {{ with partial "api/data-schema.html" (dict "schema" ($media.schema | default dict) "spec" $spec) }}
+            {{ $rows := partial "api/fields.html" (dict "schema" . "spec" $spec "prefix" "data." "depth" 1) }}
+            {{ if trim $rows " \n" }}
+            <table>
+              <thead><tr><th>Field</th><th>Type</th><th>Required</th><th>Description</th></tr></thead>
+              <tbody>{{ $rows | safeHTML }}</tbody>
+            </table>
+            {{ end }}
+            {{ end }}
+            {{ end }}
+            {{ with $media.example }}<pre><code>{{ jsonify (dict "indent" "  " "noHTMLEscape" true) . | htmlEscape | safeHTML }}</code></pre>{{ end }}
+            {{ range $media.examples }}
+            <p class="api-example-title">{{ .summary }}</p>
+            <pre><code>{{ jsonify (dict "indent" "  " "noHTMLEscape" true) .value | htmlEscape | safeHTML }}</code></pre>
+            {{ end }}
+          </details>
+          {{ end }}
+        </div>
+      </section>
+      {{ end }}
+      {{ end }}
+    </article>
+  </div>
+</main>
+{{ partial "docs/menu-script.html" . }}
+<script>
+  // Fonts and the site's widgets load after the browser jumps to #endpoint, pushing it out of view; jump again
+  window.addEventListener('load', function () {
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) { setTimeout(function () { target.scrollIntoView(); }, 300); }
+  });
+  // On phones the menu covers the page: close it when an endpoint is picked
+  document.querySelectorAll('#docs-sidebar a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (!document.body.classList.contains('docs-menu-open')) return;
+      event.preventDefault();
+      document.body.classList.remove('docs-menu-open');
+      document.getElementById('docs-menu-toggle').setAttribute('aria-expanded', 'false');
+      var id = link.getAttribute('href').slice(1);
+      history.pushState(null, '', '#' + id);
+      document.getElementById(id).scrollIntoView();
+    });
+  });
+</script>
+{{ end }}
