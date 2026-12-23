@@ -1,0 +1,71 @@
+# Free restaurant website templates slider (/free-restaurant-website-templates/): one slide per theme in
+# presencewave-themes/restaurants-cafes. Fields as in home_hero.yaml, plus note/more as in bio_page_examples.yaml.
+# Images are in static/assets/images/restaurant-templates/: <id>-site-960/1440.webp (home page at 1440×900),
+# <id>-phone.webp (320×640 at 1.5x) and <id>-tool.webp (the theme's booking or ordering tool, 1280 wide), taken
+# from the themes repo with Playwright.
+slides:
+  - id: trattoria
+    tab: Family restaurant
+    icon: fa-utensils
+    title: "A table request picker by party size, day and time"
+    business: Trattoria
+    kind: "Family restaurants"
+    note: "a free multi-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/restaurants-cafes/trattoria
+    site_alt: "Trattoria family restaurant website template in deep red: hero Pasta made by hand, every afternoon. with Reserve a table and See the menu buttons"
+    phone: The same theme on a phone
+    phone_alt: "Trattoria restaurant template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/restaurants-cafes/trattoria/
+    more: Live preview
+  - id: supper-club
+    tab: Fine dining
+    icon: fa-wine-glass
+    title: "A private event estimator with the total and the deposit"
+    business: Supper Club
+    kind: "Tasting-menu restaurants"
+    note: "a free multi-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/restaurants-cafes/supper-club
+    site_alt: "Supper Club fine dining website template, dark with gold accents: hero An evening, not just a meal. with Reserve a seat"
+    phone: The same theme on a phone
+    phone_alt: "Supper Club fine dining template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/restaurants-cafes/supper-club/
+    more: Live preview
+  - id: daybreak
+    tab: Café and brunch
+    icon: fa-mug-saucer
+    title: "An open-now badge and a menu filtered by vegetarian, vegan and gluten-free"
+    business: Daybreak
+    kind: "Cafés and brunch spots"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/restaurants-cafes/daybreak
+    site_alt: "Daybreak café website template in sunny yellow and orange: hero Good mornings, all day long. with an open-now badge"
+    phone: The same theme on a phone
+    phone_alt: "Daybreak café template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/restaurants-cafes/daybreak/
+    more: Live preview
+  - id: night-market
+    tab: Food truck
+    icon: fa-truck-front
+    title: "A weekly where-to-find-us schedule and a build-your-bowl calculator"
+    business: Night Market
+    kind: "Street food and food trucks"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/restaurants-cafes/night-market
+    site_alt: "Night Market food truck website template, dark with neon pink: hero Loud flavors. Late nights. with a pink food truck"
+    phone: The same theme on a phone
+    phone_alt: "Night Market food truck template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/restaurants-cafes/night-market/
+    more: Live preview
+  - id: pour-over
+    tab: Coffee roaster
+    icon: fa-mug-hot
+    title: "This season's coffees and a coffee subscription builder"
+    business: Pour Over
+    kind: "Coffee roasters and espresso bars"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/restaurants-cafes/pour-over
+    site_alt: "Pour Over coffee roaster website template, calm and minimal: hero Coffee, slowly. with a pour-over illustration"
+    phone: The same theme on a phone
+    phone_alt: "Pour Over coffee roaster template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/restaurants-cafes/pour-over/
+    more: Live preview
