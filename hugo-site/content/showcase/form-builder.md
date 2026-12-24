@@ -169,7 +169,7 @@ linkTitle: "Form builder"
 <li><i class="fas fa-check"></i> Every submission in your dashboard, labelled with your own field names</li>
 <li><i class="fas fa-check"></i> An email to you for each new submission</li>
 <li><i class="fas fa-check"></i> Webhooks to send submissions to your CRM or other tools</li>
-<li><i class="fas fa-check"></i> Read submissions from your own scripts with the <a href="https://static.presencewave.com/docs/api/index.html">API</a></li>
+<li><i class="fas fa-check"></i> Read submissions from your own scripts with the <a href="/api/">API</a></li>
 </ul>
 </div>
 <div class="sc-pair">
