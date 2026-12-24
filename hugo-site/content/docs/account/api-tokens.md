@@ -26,7 +26,7 @@ Send the token in the `Authorization` header of every request:
 Authorization: Bearer YOUR_TOKEN
 ```
 
-A token gives full API access to your whole account. The [API reference](https://static.presencewave.com/docs/api/index.html) lists every endpoint.
+A token gives full API access to your whole account. The [API reference](/api/) lists every endpoint.
 
 A missing or wrong token gets a `401` response with the error code `MISSING_TOKEN` or `INVALID_TOKEN`. An expired or deleted token is treated as wrong.
 
