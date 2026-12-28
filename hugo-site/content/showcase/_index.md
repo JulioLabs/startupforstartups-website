@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: a leadership coach, a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/coaches-consultants/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/coaches-consultants.webp" alt="Cedarline Coaching website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Coaches and consultants</span>
+<strong>Cedarline Coaching</strong>
+<span class="sh-text">Free call requests, a newsletter with a free 90-day plan, a waitlist for a group program, testimonials from an after-program survey and QR codes on workshop slides.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/yoga-retreats/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/yoga-retreats.webp" alt="Fernhaven Retreat website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>

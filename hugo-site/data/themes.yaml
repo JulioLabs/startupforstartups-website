@@ -454,3 +454,28 @@ industries:
         name: "Long Exhale"
         summary: "Quiet, luxurious multi-page theme for a spa retreat with a room picker that prices the stay."
         pages: multi
+  - id: coaches-consultants
+    label: "Coaches and consultants"
+    showcase: /showcase/coaches-consultants/
+    demo: "Cedarline Coaching"
+    themes:
+      - id: clear-path
+        name: "Clear Path"
+        summary: "Calm multi-page theme for a leadership coach with a program finder that shows sessions, length and price."
+        pages: multi
+      - id: spark-session
+        name: "Spark Session"
+        summary: "Bright landing page for a career or life coach with a free guide sign-up and a discovery call picker."
+        pages: single
+      - id: ledger-line
+        name: "Ledger Line"
+        summary: "Crisp multi-page theme for a small-business consultant with a project estimator and client results."
+        pages: multi
+      - id: next-chapter
+        name: "Next Chapter"
+        summary: "Soft landing page for a career change coach with a readiness check that gives a score and a next step."
+        pages: single
+      - id: boardroom
+        name: "Boardroom"
+        summary: "Dark, polished landing page for an executive coach with a package builder that prices the engagement."
+        pages: single
