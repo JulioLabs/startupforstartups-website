@@ -429,3 +429,28 @@ industries:
         name: "Common Area"
         summary: "Calm landing page for HOA and condo managers with a guide to who takes care of what."
         pages: single
+  - id: yoga-retreats
+    label: "Yoga and wellness retreats"
+    showcase: /showcase/yoga-retreats/
+    demo: "Fernhaven Retreat"
+    themes:
+      - id: still-water
+        name: "Still Water"
+        summary: "Calm multi-page theme for a retreat house with a retreat finder that shows the price and the places left."
+        pages: multi
+      - id: sun-salute
+        name: "Sun Salute"
+        summary: "Bright landing page for a yoga studio's weekend retreats, with a three-question quiz that picks one."
+        pages: single
+      - id: forest-hour
+        name: "Forest Hour"
+        summary: "Earthy landing page for a nature and wellness retreat with a day-by-day schedule."
+        pages: single
+      - id: teacher-path
+        name: "Teacher Path"
+        summary: "Crisp landing page for a 200-hour teacher training with a payment plan from deposit to last payment."
+        pages: single
+      - id: long-exhale
+        name: "Long Exhale"
+        summary: "Quiet, luxurious multi-page theme for a spa retreat with a room picker that prices the stay."
+        pages: multi
