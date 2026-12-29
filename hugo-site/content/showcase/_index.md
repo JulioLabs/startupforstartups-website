@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a leadership coach, a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: a brewery taproom, a leadership coach, a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/breweries-wineries/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/breweries-wineries.webp" alt="Ember Hollow Brewing website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Breweries and wineries</span>
+<strong>Ember Hollow Brewing</strong>
+<span class="sh-text">Private party requests, a can release banner, a weekly tap newsletter, a waitlist for a new barrel room, an after-visit survey and QR codes on table tents.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/coaches-consultants/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/coaches-consultants.webp" alt="Cedarline Coaching website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>

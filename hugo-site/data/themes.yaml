@@ -479,3 +479,28 @@ industries:
         name: "Boardroom"
         summary: "Dark, polished landing page for an executive coach with a package builder that prices the engagement."
         pages: single
+  - id: breweries-wineries
+    label: "Breweries and wineries"
+    showcase: /showcase/breweries-wineries/
+    demo: "Ember Hollow Brewing"
+    themes:
+      - id: hop-yard
+        name: "Hop Yard"
+        summary: "Bright multi-page theme for a craft brewery with a filterable tap list and a flight builder that shows the price."
+        pages: multi
+      - id: cellar-door
+        name: "Cellar Door"
+        summary: "Elegant multi-page theme for a vineyard tasting room with a wine list filter and a tasting request planner."
+        pages: multi
+      - id: barrel-house
+        name: "Barrel House"
+        summary: "Dark, rustic landing page for a brewpub with a party estimator that picks the room and gives a price range."
+        pages: single
+      - id: vine-club
+        name: "Vine Club"
+        summary: "Soft landing page for a winery's wine club with a picker for the box size, the mix and how often, with the price."
+        pages: single
+      - id: can-release
+        name: "Can Release"
+        summary: "Loud landing page for a brewery's release day with a countdown and a pickup pre-order with per-person limits."
+        pages: single
