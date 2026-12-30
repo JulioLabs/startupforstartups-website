@@ -504,3 +504,28 @@ industries:
         name: "Can Release"
         summary: "Loud landing page for a brewery's release day with a countdown and a pickup pre-order with per-person limits."
         pages: single
+  - id: nonprofits-community
+    label: "Nonprofits and community groups"
+    showcase: /showcase/nonprofits-community/
+    demo: "Cobblestone Community Pantry"
+    themes:
+      - id: open-table
+        name: "Open Table"
+        summary: "Warm multi-page theme for a food pantry with a volunteer shift picker that fills in the sign-up form."
+        pages: multi
+      - id: ripple
+        name: "Ripple"
+        summary: "Clean landing page for a small charity with an impact calculator that shows what each gift pays for."
+        pages: single
+      - id: common-ground
+        name: "Common Ground"
+        summary: "Bold, poster-style multi-page theme for a neighborhood association with a filterable events list and RSVPs."
+        pages: multi
+      - id: trail-crew
+        name: "Trail Crew"
+        summary: "Outdoorsy landing page for a clean-up group with a countdown to the next clean-up and a crew planner."
+        pages: single
+      - id: second-chance
+        name: "Second Chance"
+        summary: "Friendly landing page for an animal rescue with a foster match quiz that starts the application."
+        pages: single

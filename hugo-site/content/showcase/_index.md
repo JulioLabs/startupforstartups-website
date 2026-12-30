@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a brewery taproom, a leadership coach, a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: a community food pantry, a brewery taproom, a leadership coach, a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,16 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/nonprofits-community/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/nonprofits-community.webp" alt="Cobblestone Community Pantry website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Nonprofits and community groups</span>
+<strong>Cobblestone Community Pantry</strong>
+<span class="sh-text">Volunteer sign-ups, a coat drive banner, a monthly newsletter, a list for a new Saturday market, a neighbor and volunteer survey and QR codes on flyers and donation bins.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/breweries-wineries/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/breweries-wineries.webp" alt="Ember Hollow Brewing website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
