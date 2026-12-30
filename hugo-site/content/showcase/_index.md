@@ -1,6 +1,6 @@
 ---
 title: "Industry Showcases: See How Businesses Run on PresenceWave"
-description: "Tour demo businesses using every PresenceWave tool: a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
+description: "Tour demo businesses using every PresenceWave tool: a community food pantry, a brewery taproom, a leadership coach, a yoga retreat, a property manager, an auto repair shop, a moving company, a tutoring center, a pet care business, a photographer, a wedding planner, a real estate team, dentist, salon, café, gym, cleaner, lawn care and home services company, tour operator, SaaS, online store and online course creator."
 date: 2026-11-25
 draft: false
 layout: "landing"
@@ -33,6 +33,46 @@ linkTitle: "Showcases"
 <h2 class="rp-h2">Every tool, set up for one business.</h2></div>
 </div>
 <div class="sh-grid">
+
+<a class="sh-card" href="/showcase/nonprofits-community/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/nonprofits-community.webp" alt="Cobblestone Community Pantry website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Nonprofits and community groups</span>
+<strong>Cobblestone Community Pantry</strong>
+<span class="sh-text">Volunteer sign-ups, a coat drive banner, a monthly newsletter, a list for a new Saturday market, a neighbor and volunteer survey and QR codes on flyers and donation bins.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
+
+<a class="sh-card" href="/showcase/breweries-wineries/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/breweries-wineries.webp" alt="Ember Hollow Brewing website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Breweries and wineries</span>
+<strong>Ember Hollow Brewing</strong>
+<span class="sh-text">Private party requests, a can release banner, a weekly tap newsletter, a waitlist for a new barrel room, an after-visit survey and QR codes on table tents.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
+
+<a class="sh-card" href="/showcase/coaches-consultants/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/coaches-consultants.webp" alt="Cedarline Coaching website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Coaches and consultants</span>
+<strong>Cedarline Coaching</strong>
+<span class="sh-text">Free call requests, a newsletter with a free 90-day plan, a waitlist for a group program, testimonials from an after-program survey and QR codes on workshop slides.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
+
+<a class="sh-card" href="/showcase/yoga-retreats/">
+<span class="sh-shot"><img src="/assets/images/showcase/index/yoga-retreats.webp" alt="Fernhaven Retreat website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>
+<span class="sh-body">
+<span class="sh-industry">Yoga and wellness retreats</span>
+<strong>Fernhaven Retreat</strong>
+<span class="sh-text">Requests to hold a place, a journal for slowing down, a waitlist for winter day retreats, an after-retreat survey and QR codes on room cards.</span>
+<span class="sh-more">Take the tour <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+</span>
+</a>
 
 <a class="sh-card" href="/showcase/property-management/">
 <span class="sh-shot"><img src="/assets/images/showcase/index/property-management.webp" alt="Juniper Key website with PresenceWave widgets" loading="lazy" width="640" height="400"></span>

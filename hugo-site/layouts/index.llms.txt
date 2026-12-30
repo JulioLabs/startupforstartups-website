@@ -37,8 +37,14 @@
 ## Docs: how to use PresenceWave
 
 The full text of every docs page is in https://presencewave.com/llms-full.txt
-{{ range $docs.ByWeight }}
+{{ with site.GetPage "/docs" }}
 - [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- range .Sections.ByWeight }}{{ if not .Params.noindex }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- range (where .RegularPages "Params.noindex" "!=" true).ByWeight }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}{{ end }}
+{{- end }}
 {{- end }}
 
 ## Optional

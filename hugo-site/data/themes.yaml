@@ -429,3 +429,103 @@ industries:
         name: "Common Area"
         summary: "Calm landing page for HOA and condo managers with a guide to who takes care of what."
         pages: single
+  - id: yoga-retreats
+    label: "Yoga and wellness retreats"
+    showcase: /showcase/yoga-retreats/
+    demo: "Fernhaven Retreat"
+    themes:
+      - id: still-water
+        name: "Still Water"
+        summary: "Calm multi-page theme for a retreat house with a retreat finder that shows the price and the places left."
+        pages: multi
+      - id: sun-salute
+        name: "Sun Salute"
+        summary: "Bright landing page for a yoga studio's weekend retreats, with a three-question quiz that picks one."
+        pages: single
+      - id: forest-hour
+        name: "Forest Hour"
+        summary: "Earthy landing page for a nature and wellness retreat with a day-by-day schedule."
+        pages: single
+      - id: teacher-path
+        name: "Teacher Path"
+        summary: "Crisp landing page for a 200-hour teacher training with a payment plan from deposit to last payment."
+        pages: single
+      - id: long-exhale
+        name: "Long Exhale"
+        summary: "Quiet, luxurious multi-page theme for a spa retreat with a room picker that prices the stay."
+        pages: multi
+  - id: coaches-consultants
+    label: "Coaches and consultants"
+    showcase: /showcase/coaches-consultants/
+    demo: "Cedarline Coaching"
+    themes:
+      - id: clear-path
+        name: "Clear Path"
+        summary: "Calm multi-page theme for a leadership coach with a program finder that shows sessions, length and price."
+        pages: multi
+      - id: spark-session
+        name: "Spark Session"
+        summary: "Bright landing page for a career or life coach with a free guide sign-up and a discovery call picker."
+        pages: single
+      - id: ledger-line
+        name: "Ledger Line"
+        summary: "Crisp multi-page theme for a small-business consultant with a project estimator and client results."
+        pages: multi
+      - id: next-chapter
+        name: "Next Chapter"
+        summary: "Soft landing page for a career change coach with a readiness check that gives a score and a next step."
+        pages: single
+      - id: boardroom
+        name: "Boardroom"
+        summary: "Dark, polished landing page for an executive coach with a package builder that prices the engagement."
+        pages: single
+  - id: breweries-wineries
+    label: "Breweries and wineries"
+    showcase: /showcase/breweries-wineries/
+    demo: "Ember Hollow Brewing"
+    themes:
+      - id: hop-yard
+        name: "Hop Yard"
+        summary: "Bright multi-page theme for a craft brewery with a filterable tap list and a flight builder that shows the price."
+        pages: multi
+      - id: cellar-door
+        name: "Cellar Door"
+        summary: "Elegant multi-page theme for a vineyard tasting room with a wine list filter and a tasting request planner."
+        pages: multi
+      - id: barrel-house
+        name: "Barrel House"
+        summary: "Dark, rustic landing page for a brewpub with a party estimator that picks the room and gives a price range."
+        pages: single
+      - id: vine-club
+        name: "Vine Club"
+        summary: "Soft landing page for a winery's wine club with a picker for the box size, the mix and how often, with the price."
+        pages: single
+      - id: can-release
+        name: "Can Release"
+        summary: "Loud landing page for a brewery's release day with a countdown and a pickup pre-order with per-person limits."
+        pages: single
+  - id: nonprofits-community
+    label: "Nonprofits and community groups"
+    showcase: /showcase/nonprofits-community/
+    demo: "Cobblestone Community Pantry"
+    themes:
+      - id: open-table
+        name: "Open Table"
+        summary: "Warm multi-page theme for a food pantry with a volunteer shift picker that fills in the sign-up form."
+        pages: multi
+      - id: ripple
+        name: "Ripple"
+        summary: "Clean landing page for a small charity with an impact calculator that shows what each gift pays for."
+        pages: single
+      - id: common-ground
+        name: "Common Ground"
+        summary: "Bold, poster-style multi-page theme for a neighborhood association with a filterable events list and RSVPs."
+        pages: multi
+      - id: trail-crew
+        name: "Trail Crew"
+        summary: "Outdoorsy landing page for a clean-up group with a countdown to the next clean-up and a crew planner."
+        pages: single
+      - id: second-chance
+        name: "Second Chance"
+        summary: "Friendly landing page for an animal rescue with a foster match quiz that starts the application."
+        pages: single

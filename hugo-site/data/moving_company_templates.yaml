@@ -1,0 +1,71 @@
+# Moving company website design slider (/moving-company-website-design/): one slide per theme in
+# presencewave-themes/moving-companies. Fields as in home_hero.yaml, plus note/more as in bio_page_examples.yaml.
+# Images are in static/assets/images/moving-company-templates/: <id>-site-960/1440.webp (home page at 1440×900),
+# <id>-phone.webp (320×640 at 1.5x) and <id>-tool.webp (the theme's quote tool, 1280 wide), taken from the
+# themes repo with Playwright.
+slides:
+  - id: box-and-dolly
+    tab: Local moves
+    icon: fa-truck
+    title: "A move cost estimator that turns home size, distance and stairs into a price range"
+    business: Box & Dolly
+    kind: "Local movers"
+    note: "a free multi-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/moving-companies/box-and-dolly
+    site_alt: "Box & Dolly local moving company website template: hero with Estimate my move and Get a free quote buttons, and a three-step how it works"
+    phone: The same theme on a phone
+    phone_alt: "Box & Dolly moving company template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/moving-companies/box-and-dolly/
+    more: Live preview
+  - id: long-haul
+    tab: Long distance
+    icon: fa-route
+    title: "A planner that shows the distance, a price range and the delivery window"
+    business: Long Haul
+    kind: "Long-distance movers"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/moving-companies/long-haul
+    site_alt: "Long Haul long-distance moving website template, dark with orange accents: hero with a route map and a Plan my move button"
+    phone: The same theme on a phone
+    phone_alt: "Long Haul long-distance moving template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/moving-companies/long-haul/
+    more: Live preview
+  - id: small-load
+    tab: Small moves
+    icon: fa-couch
+    title: "An item checklist that picks the vehicle, the crew and the time"
+    business: Small Load
+    kind: "Small moves and moving help"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/moving-companies/small-load
+    site_alt: "Small Load moving help website template, minimal black and lime: hero asking Just a few things to move? with a van"
+    phone: The same theme on a phone
+    phone_alt: "Small Load moving help template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/moving-companies/small-load/
+    more: Live preview
+  - id: office-shift
+    tab: Office moves
+    icon: fa-building
+    title: "An office move planner with the phases, move nights and crew size"
+    business: Office Shift
+    kind: "Office and commercial movers"
+    note: "a free multi-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/moving-companies/office-shift
+    site_alt: "Office Shift commercial moving website template in blue: hero Close on Friday. Open on Monday. with a floor plan illustration"
+    phone: The same theme on a phone
+    phone_alt: "Office Shift office moving template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/moving-companies/office-shift/
+    more: Live preview
+  - id: safe-keep
+    tab: Storage
+    icon: fa-warehouse
+    title: "A storage size finder with a unit size and the monthly price"
+    business: Safe Keep
+    kind: "Moving and storage companies"
+    note: "a free single-page theme"
+    site_label: juliolabs.github.io/presencewave-themes/moving-companies/safe-keep
+    site_alt: "Safe Keep moving and storage website template in warm terracotta: hero Between homes? We'll keep your things safe. with a storage building"
+    phone: The same theme on a phone
+    phone_alt: "Safe Keep moving and storage template on a phone"
+    showcase: https://juliolabs.github.io/presencewave-themes/moving-companies/safe-keep/
+    more: Live preview
