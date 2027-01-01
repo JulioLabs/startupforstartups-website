@@ -529,3 +529,28 @@ industries:
         name: "Second Chance"
         summary: "Friendly landing page for an animal rescue with a foster match quiz that starts the application."
         pages: single
+  - id: construction-remodeling
+    label: "Construction and remodeling"
+    showcase: /showcase/construction-remodeling/
+    demo: "Quarrystone Build & Remodel"
+    themes:
+      - id: blueprint
+        name: "Blueprint"
+        summary: "Precise multi-page theme for a design-build remodeler with a filterable project gallery and a ballpark estimator."
+        pages: multi
+      - id: framing
+        name: "Framing"
+        summary: "Bold landing page for a custom home builder with a build timeline planner that draws each phase."
+        pages: single
+      - id: roofline
+        name: "Roofline"
+        summary: "Sturdy landing page for a roofer with a storm damage bar and a roof estimate by size, pitch and material."
+        pages: single
+      - id: joist
+        name: "Joist"
+        summary: "Friendly landing page for a deck builder with a deck builder tool that sketches the plan and prices it."
+        pages: single
+      - id: tilework
+        name: "Tilework"
+        summary: "Elegant multi-page theme for a kitchen and bath studio with a style-filtered gallery and a showroom visit planner."
+        pages: multi
